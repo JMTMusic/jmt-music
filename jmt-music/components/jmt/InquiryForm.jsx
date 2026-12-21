@@ -5,8 +5,13 @@ import { submitContact } from "@/app/contact/actions";
 import { trackEvent } from "@/lib/analytics";
 import styles from "./jmt.module.css";
 
-const WORKING_ON = ["Single", "Multiple Songs", "EP", "Album", "Unreleased Idea", "Other"];
-const LOOKING_FOR = ["Production", "Song Development", "Arrangement", "Mixing", "Not Sure Yet", "Other"];
+const PROJECT_TYPES = [
+  "Full Song Production",
+  "Beat / Instrumental Production",
+  "Mixing & Mastering",
+  "Session Piano / Keys / Synths",
+  "Other"
+];
 
 const emailRe = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
@@ -25,16 +30,14 @@ export function InquiryForm() {
     const data = new FormData(form);
     const name = String(data.get("name") || "").trim();
     const email = String(data.get("email") || "").trim();
-    const musicLink = String(data.get("musicLink") || "").trim();
-    const workingOn = String(data.get("workingOn") || "");
-    const lookingFor = String(data.get("lookingFor") || "");
+    const projectType = String(data.get("projectType") || "");
     const project = String(data.get("project") || "").trim();
     const honey = String(data.get("_honey") || "");
 
     const nextErrors = {};
     if (!name) nextErrors.name = "Please enter your name or artist name.";
     if (!email || !emailRe.test(email)) nextErrors.email = "Please enter a valid email address.";
-    if (!workingOn) nextErrors.workingOn = "Please choose one.";
+    if (!projectType) nextErrors.projectType = "Please choose a project type.";
     if (!project) nextErrors.project = "Tell me a little about the project.";
     setErrors(nextErrors);
 
@@ -49,11 +52,7 @@ export function InquiryForm() {
     setStatus("sending");
     setStatusMsg("Sending your inquiry…");
 
-    const messageLines = [];
-    if (musicLink) messageLines.push(`Music link: ${musicLink}`);
-    messageLines.push(`Working on: ${workingOn}`);
-    if (lookingFor) messageLines.push(`Looking for: ${lookingFor}`);
-    messageLines.push("", project);
+    const messageLines = [`Project type: ${projectType}`, "", project];
 
     try {
       token.current ||= crypto.randomUUID();
@@ -61,11 +60,11 @@ export function InquiryForm() {
         submissionToken: token.current,
         name,
         email,
-        subject: `Project inquiry — ${workingOn}`,
+        subject: `Project inquiry — ${projectType}`,
         message: messageLines.join("\n")
       });
       if (result.status === "error") throw new Error("send failed");
-      trackEvent("contact_form_submit", { source: "inquiries_page", working_on: workingOn, looking_for: lookingFor || "not specified" });
+      trackEvent("contact_form_submit", { source: "inquiries_page", project_type: projectType });
       setStatus("success");
       setStatusMsg("");
       token.current = null;
@@ -90,7 +89,7 @@ export function InquiryForm() {
       <input type="text" name="_honey" tabIndex={-1} autoComplete="off" hidden />
 
       <div className={styles.fGroup}>
-        <label className={styles.fLabel} htmlFor="f-name">Name / Artist Name <span className={styles.req}>*</span></label>
+        <label className={styles.fLabel} htmlFor="f-name">Name or artist name <span className={styles.req}>*</span></label>
         <input className={styles.field} id="f-name" name="name" type="text" autoComplete="name" required aria-required="true" aria-describedby="err-name" />
         <span className={styles.fError} id="err-name">{errors.name || ""}</span>
       </div>
@@ -102,43 +101,26 @@ export function InquiryForm() {
       </div>
 
       <div className={styles.fGroup}>
-        <label className={styles.fLabel} htmlFor="f-link">Music Link <span className={styles.optTag}>(optional &mdash; Spotify, SoundCloud, YouTube, Apple Music, Drive, Dropbox, etc.)</span></label>
-        <input className={styles.field} id="f-link" name="musicLink" type="url" placeholder="https://" autoComplete="url" />
-      </div>
-
-      <div className={styles.fGroup}>
-        <span className={styles.fLabel} id="lbl-working">What are you working on? <span className={styles.req}>*</span></span>
-        <div className={styles.optGroup} role="radiogroup" aria-labelledby="lbl-working" aria-describedby="err-working">
-          {WORKING_ON.map((opt) => (
+        <span className={styles.fLabel} id="lbl-type">Project type <span className={styles.req}>*</span></span>
+        <div className={styles.optGroup} role="radiogroup" aria-labelledby="lbl-type" aria-describedby="err-type">
+          {PROJECT_TYPES.map((opt) => (
             <label className={styles.opt} key={opt}>
-              <input type="radio" name="workingOn" value={opt} required />
+              <input type="radio" name="projectType" value={opt} required />
               <span>{opt}</span>
             </label>
           ))}
         </div>
-        <span className={styles.fError} id="err-working">{errors.workingOn || ""}</span>
+        <span className={styles.fError} id="err-type">{errors.projectType || ""}</span>
       </div>
 
       <div className={styles.fGroup}>
-        <span className={styles.fLabel} id="lbl-looking">What are you looking for? <span className={styles.optTag}>(optional)</span></span>
-        <div className={styles.optGroup} role="radiogroup" aria-labelledby="lbl-looking">
-          {LOOKING_FOR.map((opt) => (
-            <label className={styles.opt} key={opt}>
-              <input type="radio" name="lookingFor" value={opt} />
-              <span>{opt}</span>
-            </label>
-          ))}
-        </div>
-      </div>
-
-      <div className={styles.fGroup}>
-        <label className={styles.fLabel} htmlFor="f-project">Tell Me About The Project <span className={styles.req}>*</span></label>
+        <label className={styles.fLabel} htmlFor="f-project">Tell me about your project <span className={styles.req}>*</span></label>
         <textarea
           className={`${styles.field} ${styles.textarea}`}
           id="f-project"
           name="project"
           rows={6}
-          placeholder="Tell me about the music, where you're at with it, and what you're hoping to build."
+          placeholder="What are you working on, where is it at, and what would you like help with? Links to demos are welcome."
           required
           aria-required="true"
           aria-describedby="err-project"
