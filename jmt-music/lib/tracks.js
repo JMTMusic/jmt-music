@@ -1,22 +1,23 @@
 import catalog from "@/tracks.json";
-
-export const tracks = [...catalog.tracks].sort(
-  (a, b) => new Date(b.releaseDate) - new Date(a.releaseDate)
-);
+import waveforms from "@/lib/waveforms.json";
 
 export const genres = catalog.genres;
-
-export function getTrack(slug) {
-  return tracks.find((track) => track.slug === slug);
-}
 
 export function getGenreName(id) {
   return genres.find((genre) => genre.id === id)?.name ?? id;
 }
 
-export function getSimilarTracks(track, limit = 3) {
-  return tracks
-    .filter((item) => item.slug !== track.slug)
-    .sort((a, b) => Number(b.genre === track.genre) - Number(a.genre === track.genre))
-    .slice(0, limit);
-}
+/** Tracks shown in the site player, in their set order, with waveform peaks and duration. */
+export const portfolio = catalog.tracks
+  .filter((track) => track.portfolioOrder)
+  .sort((a, b) => a.portfolioOrder - b.portfolioOrder)
+  .map((track) => ({
+    id: track.slug,
+    title: track.title,
+    genre: getGenreName(track.genre),
+    audio: track.audioUrl,
+    duration: waveforms.tracks[track.slug]?.duration ?? 0,
+    peaks: waveforms.tracks[track.slug]?.peaks ?? []
+  }));
+
+export const DEFAULT_TRACK = "days-gone-by";

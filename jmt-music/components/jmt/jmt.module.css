@@ -272,3 +272,27 @@
 .footRow span, .footRow a{ font-family:var(--font-m); font-size:11px; letter-spacing:.08em; color:var(--gray); }
 .footRow a:hover{ color:var(--blue); }
 .footLinks{ display:flex; gap:22px; }
+
+/* Light theme for the inquiry form inside the redesigned site. */
+.light{
+  --ink:#ffffff;
+  --paper:#0b0b0b;
+  --gray:#6b6b6b;
+  --line: rgba(11,11,11,.18);
+  --line-soft: rgba(11,11,11,.08);
+  --err:#b3261e;
+  --font-b:'Hanken Grotesk', system-ui, sans-serif;
+  --font-m:'IBM Plex Mono', ui-monospace, monospace;
+  background:transparent;
+  color:#0b0b0b;
+  overflow-x:visible;
+}
+.light .pillBtn{ background:#0b0b0b; color:#ffffff; border-color:#0b0b0b; opacity:1; animation:none; }
+.light .pillBtn:hover{ background:#2559B8; border-color:#2559B8; color:#ffffff; }
+.light .opt input:checked ~ span{ background:rgba(37,89,184,.08); }
+.light .pillBtn{ min-height:52px; padding:0 28px; font-size:15px; font-weight:600; letter-spacing:0; text-transform:none; }
+.light .opt span{ border-radius:999px; border-color:#d4d4cf; padding:8px 15px; font-family:var(--font-b); font-size:13px; font-weight:500; letter-spacing:0; text-transform:none; color:#0b0b0b; }
+.light .opt:hover span{ border-color:#0b0b0b; color:#0b0b0b; }
+.light .opt input:checked ~ span{ background:#0b0b0b; border-color:#0b0b0b; color:#ffffff; }
+.light .fLabel{ font-family:var(--font-b); font-size:14px; font-weight:600; letter-spacing:0; text-transform:none; color:#0b0b0b; }
+.light .optTag{ color:#6b6b6b; font-weight:400; }

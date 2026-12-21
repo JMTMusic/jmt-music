@@ -486,3 +486,37 @@ h1, h2 { font-family: Georgia, "Times New Roman", serif; font-weight: 400; lette
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
 }
+
+/* ---------- JMT Music public site (approved "Your Personal Producer" design) ---------- */
+html:has(.jmt-site) { background: #f2f2f0; }
+body:has(.jmt-site) { background: #f2f2f0; }
+body:has(.jmt-site)::before { display: none; }
+.jmt-site { background: #f2f2f0; color: #0b0b0b; font-family: 'Hanken Grotesk', system-ui, sans-serif; line-height: normal; -webkit-font-smoothing: antialiased; overflow-x: clip; }
+.jmt-site h1, .jmt-site h2, .jmt-site h3 { font-family: inherit; }
+.jmt-site img { max-width: 100%; }
+.jmt-site a { color: #0b0b0b; }
+.jmt-site a:hover { color: #2559B8; }
+.jmt-site :focus-visible { outline: 2px solid #2559B8; outline-offset: 3px; }
+.jmt-site .nl a { color: #555; text-decoration: none; }
+.jmt-site .nl a:hover { color: #0b0b0b; }
+.jmt-site .btn { transition: background .2s; }
+.jmt-site .btn, .jmt-site .btn:hover { color: #ffffff; }
+.jmt-site .btn:hover { background: #2559B8 !important; }
+.jmt-site .chip { transition: background .2s, border-color .2s; }
+.jmt-site .chip:hover { border-color: #0b0b0b !important; }
+.jmt-site .tr { transition: background .2s; }
+.jmt-site .tr:hover { background: #f6f6f3 !important; }
+.jmt-site .card { box-shadow: 0 1px 1px rgba(11,11,11,.03), 0 2px 6px rgba(11,11,11,.04), 0 24px 48px -24px rgba(11,11,11,.18); }
+.jmt-site .tick { position: absolute; top: -1px; left: clamp(20px, 5vw, 40px); width: 40px; height: 2px; background: #2559B8; }
+.jmt-site .dark-link, .jmt-site .dark-link:hover { color: #f2f2f0; }
+.jmt-header { max-width: 1240px; margin: 0 auto; padding: 22px clamp(20px, 5vw, 40px); display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+.jmt-logo { text-decoration: none; font-size: 13px; letter-spacing: .3em; text-transform: uppercase; }
+.jmt-logo b { font-weight: 700; }
+.jmt-logo span { color: #6b6b6b; margin-left: .3em; }
+.jmt-site .nl { display: flex; gap: 32px; font-size: 15px; }
+.jmt-header-cta { font-size: 15px; font-weight: 600; text-decoration: none; }
+@media (max-width: 900px) { .jmt-site .nl { display: none; } }
+.jmt-footer { max-width: 1240px; margin: 0 auto; padding: 32px clamp(20px, 5vw, 40px) 44px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 14px 24px; font-size: 14px; color: #6b6b6b; }
+.jmt-footer nav { display: flex; flex-wrap: wrap; gap: 24px; }
+.jmt-site .jmt-footer a { color: #4a4a4a; text-decoration: none; }
+.jmt-site .jmt-footer a:hover { color: #2559B8; }
