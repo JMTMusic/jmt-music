@@ -24,8 +24,14 @@ def rms(a, n):
 tracks, hero, strip = {}, "", []
 for mp3 in sorted(AUDIO.glob("*.mp3")):
     a = samples(mp3)
+    # Warn about silent tails: the player shows the file's full length.
+    loud = np.nonzero(np.abs(a) > 10 ** (-55 / 20))[0]
+    tail = (len(a) - (loud[-1] if len(loud) else 0)) / 8000
+    if tail > 1.5:
+        print(f"WARNING: {mp3.name} ends with {tail:.1f}s of silence - trim it, e.g. "
+              f"ffmpeg -i in.mp3 -t <seconds> -c copy out.mp3")
     r = rms(a, 56); lo = r.min() * 0.6; r = (r - lo) / max(r.max() - lo, 1e-9)
-    tracks[mp3.stem] = {"duration": round(len(a) / 8000), "peaks": [round(0.2 + 0.8 * float(x) ** 0.85, 2) for x in r]}
+    tracks[mp3.stem] = {"duration": int(len(a) / 8000), "peaks": [round(0.2 + 0.8 * float(x) ** 0.85, 2) for x in r]}
     if mp3.stem == HERO_TRACK:
         p = rms(a, 240); p = (p / max(p.max(), 1e-9)) ** 0.8
         step = 1160 / (len(p) - 1)
