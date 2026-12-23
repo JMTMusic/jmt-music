@@ -15,6 +15,10 @@ export const metadata = {
     title: "JMT Music — Your Personal Producer",
     description: "One-on-one music production for independent artists and songwriters.",
     images: [{ url: "/images/jonathan-tripp-piano.jpg", width: 1200, height: 1600, alt: "Jonathan Tripp at a grand piano" }]
+  },
+  // Business profile site verification (requested Dec 23, 2026).
+  other: {
+    "business-profile-verification": "e7Z1FUktMZIzoIshqbAbKBBxfrZsXghfygBBOTrO1SY"
   }
 };
 
