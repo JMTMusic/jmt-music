@@ -1,6 +1,25 @@
 {
   "tracks": [
     {
+      "title": "What I Said",
+      "slug": "what-i-said",
+      "genre": "pop",
+      "mood": "",
+      "bpm": null,
+      "key": null,
+      "coverImage": "",
+      "audioUrl": "/audio/what-i-said.mp3",
+      "shortDescription": "",
+      "description": "",
+      "productionRole": "",
+      "productionNotes": "",
+      "beatstarsUrl": null,
+      "releaseDate": "2026-12-22",
+      "featured": true,
+      "tags": [],
+      "portfolioOrder": 1
+    },
+    {
       "title": "Days Gone By",
       "slug": "days-gone-by",
       "genre": "chill",
@@ -17,7 +36,7 @@
       "releaseDate": "2026-10-14",
       "featured": true,
       "tags": [],
-      "portfolioOrder": 2
+      "portfolioOrder": 3
     },
     {
       "title": "Bang",
@@ -36,7 +55,7 @@
       "releaseDate": "2026-09-25",
       "featured": true,
       "tags": [],
-      "portfolioOrder": 5
+      "portfolioOrder": 6
     },
     {
       "title": "Boss",
@@ -55,7 +74,7 @@
       "releaseDate": "2026-09-25",
       "featured": true,
       "tags": [],
-      "portfolioOrder": 6
+      "portfolioOrder": 7
     },
     {
       "title": "Heat Check",
@@ -74,7 +93,7 @@
       "releaseDate": "2026-09-25",
       "featured": true,
       "tags": [],
-      "portfolioOrder": 1
+      "portfolioOrder": 2
     },
     {
       "title": "Luxe",
@@ -93,7 +112,7 @@
       "releaseDate": "2026-09-25",
       "featured": true,
       "tags": [],
-      "portfolioOrder": 4
+      "portfolioOrder": 5
     },
     {
       "title": "New Thang",
@@ -112,7 +131,7 @@
       "releaseDate": "2026-09-25",
       "featured": true,
       "tags": [],
-      "portfolioOrder": 7
+      "portfolioOrder": 8
     },
     {
       "title": "Spin",
@@ -131,7 +150,7 @@
       "releaseDate": "2026-09-25",
       "featured": true,
       "tags": [],
-      "portfolioOrder": 3
+      "portfolioOrder": 4
     },
     {
       "title": "Dreaming",
@@ -212,6 +231,10 @@
     {
       "id": "cinematic",
       "name": "Cinematic"
+    },
+    {
+      "id": "pop",
+      "name": "Pop"
     }
   ]
 }

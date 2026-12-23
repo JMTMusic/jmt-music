@@ -20,4 +20,4 @@ export const portfolio = catalog.tracks
     peaks: waveforms.tracks[track.slug]?.peaks ?? []
   }));
 
-export const DEFAULT_TRACK = "days-gone-by";
+export const DEFAULT_TRACK = "what-i-said";
