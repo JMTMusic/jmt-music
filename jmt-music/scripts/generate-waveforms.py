@@ -10,7 +10,7 @@ import numpy as np
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 AUDIO = ROOT / "public" / "audio"
 OUT = ROOT / "lib" / "waveforms.json"
-HERO_TRACK = "days-gone-by"   # drawn as the fine line under the homepage hero
+HERO_TRACK = "what-i-said"   # drawn as the fine line under the homepage hero
 STRIP_TRACK = "spin"          # small bar strip on the Full Song Production card
 
 def samples(path):

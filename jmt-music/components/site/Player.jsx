@@ -11,6 +11,11 @@ const fmt = (s) => {
 const PlayIcon = ({ size }) => (
   <svg width={size[0]} height={size[1]} viewBox="0 0 12 14" aria-hidden="true"><path d="M2 1.5v11l9-5.5z" fill="currentColor" /></svg>
 );
+const SkipIcon = ({ back }) => (
+  <svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true" style={back ? { transform: "scaleX(-1)" } : undefined}>
+    <path d="M1.5 1.5v11l8-5.5z" fill="currentColor" /><rect x="10.5" y="1.5" width="2" height="11" fill="currentColor" />
+  </svg>
+);
 const PauseIcon = ({ size }) => (
   <svg width={size[0]} height={size[1]} viewBox="0 0 14 16" aria-hidden="true"><rect x="1" y="1" width="4" height="14" fill="currentColor" /><rect x="9" y="1" width="4" height="14" fill="currentColor" /></svg>
 );
@@ -47,6 +52,16 @@ export function Player({ variant = "home" }) {
     a.play().catch(() => setPlaying(false));
   };
 
+  // Start a track from the beginning and play it.
+  const go = (track) => {
+    const a = getAudio();
+    if (currentId !== track.id || !a.src) a.src = track.audio;
+    a.currentTime = 0; setT(0);
+    setCurrentId(track.id);
+    setPlaying(true);
+    a.play().catch(() => setPlaying(false));
+  };
+
   const current = portfolio.find((x) => x.id === currentId) ?? portfolio[0];
   const genres = useMemo(() => ["All", ...new Set(portfolio.map((x) => x.genre))], []);
   const shown = genre === "All" ? portfolio : portfolio.filter((x) => x.genre === genre);
@@ -73,6 +88,31 @@ export function Player({ variant = "home" }) {
       {current.peaks.map((v, i) => (
         <i key={i} style={{ display: "block", flex: 1, minWidth: 0, height: `${Math.round(v * 100)}%`, borderRadius: 2, background: (i + 0.5) / current.peaks.length <= frac ? "#2559B8" : "#d6d6d0" }} />
       ))}
+    </div>
+  );
+
+  // Skip within the tracks currently listed (respects the genre filter).
+  const queue = shown.some((x) => x.id === current.id) ? shown : portfolio;
+  const step = (dir) => {
+    const i = queue.findIndex((x) => x.id === current.id);
+    go(queue[(i + dir + queue.length) % queue.length]);
+  };
+  // Back: restart if more than 3 seconds in, otherwise go to the previous track.
+  const back = () => {
+    const a = audioRef.current;
+    if (a && a.src && a.currentTime > 3) { a.currentTime = 0; setT(0); return; }
+    step(-1);
+  };
+  const skipButton = (dir) => (
+    <button type="button" className="skip" onClick={dir < 0 ? back : () => step(1)}
+      aria-label={dir < 0 ? "Restart or previous track" : "Next track"} title={dir < 0 ? "Restart / previous" : "Next"}
+      style={{ width: 40, height: 40, flex: "none", borderRadius: "50%", border: "1px solid #d4d4cf", background: "transparent", color: "#0b0b0b", display: "grid", placeItems: "center", cursor: "pointer" }}>
+      <SkipIcon back={dir < 0} />
+    </button>
+  );
+  const controls = (size) => (
+    <div style={{ display: "flex", alignItems: "center", gap: 10, flex: "none" }}>
+      {skipButton(-1)}{bigButton(size, [11, 13])}{skipButton(1)}
     </div>
   );
 
@@ -121,7 +161,7 @@ export function Player({ variant = "home" }) {
           <p style={{ margin: "10px 0 0", fontSize: 15, color: "#6b6b6b" }}>Produced by JMT Music <span style={{ color: "#2559B8" }}>· {current.genre}</span></p>
           {wave}
           <div style={{ display: "flex", alignItems: "center", gap: 20, marginTop: 24 }}>
-            {bigButton(64, [11, 13])}
+            {controls(64)}
             <div style={{ flex: 1, display: "flex", justifyContent: "space-between", fontFamily: "'IBM Plex Mono', monospace", fontSize: 13, color: "#6b6b6b" }}>{times()}</div>
           </div>
         </div>
@@ -142,7 +182,7 @@ export function Player({ variant = "home" }) {
           <p style={{ margin: 0, fontSize: 26, fontWeight: 600, letterSpacing: "-0.01em" }}>{current.title}</p>
           <p style={{ margin: "4px 0 0", fontSize: 14, color: "#6b6b6b" }}>Produced by JMT Music <span style={{ color: "#2559B8" }}>· {current.genre}</span></p>
         </div>
-        {bigButton(56, [11, 13])}
+        {controls(56)}
       </div>
       {wave}
       <div style={{ display: "flex", justifyContent: "space-between", marginTop: 8, fontFamily: "'IBM Plex Mono', monospace", fontSize: 12, color: "#6b6b6b" }}>{times()}</div>
