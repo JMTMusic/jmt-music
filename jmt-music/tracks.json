@@ -20,6 +20,25 @@
       "portfolioOrder": 1
     },
     {
+      "title": "Notice Me",
+      "slug": "notice-me",
+      "genre": "pop",
+      "mood": "",
+      "bpm": null,
+      "key": null,
+      "coverImage": "",
+      "audioUrl": "/audio/notice-me.mp3",
+      "shortDescription": "",
+      "description": "",
+      "productionRole": "",
+      "productionNotes": "",
+      "beatstarsUrl": null,
+      "releaseDate": "2026-12-24",
+      "featured": true,
+      "tags": [],
+      "portfolioOrder": 2
+    },
+    {
       "title": "Days Gone By",
       "slug": "days-gone-by",
       "genre": "pop",
@@ -36,7 +55,7 @@
       "releaseDate": "2026-10-14",
       "featured": true,
       "tags": [],
-      "portfolioOrder": 3
+      "portfolioOrder": 4
     },
     {
       "title": "Bang",
@@ -55,7 +74,7 @@
       "releaseDate": "2026-09-25",
       "featured": true,
       "tags": [],
-      "portfolioOrder": 6
+      "portfolioOrder": 7
     },
     {
       "title": "Boss",
@@ -74,7 +93,7 @@
       "releaseDate": "2026-09-25",
       "featured": true,
       "tags": [],
-      "portfolioOrder": 7
+      "portfolioOrder": 8
     },
     {
       "title": "Heat Check",
@@ -93,7 +112,7 @@
       "releaseDate": "2026-09-25",
       "featured": true,
       "tags": [],
-      "portfolioOrder": 2
+      "portfolioOrder": 3
     },
     {
       "title": "Luxe",
@@ -112,7 +131,7 @@
       "releaseDate": "2026-09-25",
       "featured": true,
       "tags": [],
-      "portfolioOrder": 5
+      "portfolioOrder": 6
     },
     {
       "title": "New Thang",
@@ -131,7 +150,7 @@
       "releaseDate": "2026-09-25",
       "featured": true,
       "tags": [],
-      "portfolioOrder": 8
+      "portfolioOrder": 9
     },
     {
       "title": "Spin",
@@ -150,7 +169,7 @@
       "releaseDate": "2026-09-25",
       "featured": true,
       "tags": [],
-      "portfolioOrder": 4
+      "portfolioOrder": 5
     },
     {
       "title": "Dreaming",
