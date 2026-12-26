@@ -378,6 +378,7 @@ var JMT_PRECALL = {
     var cds = $$("[data-countdown]");
 
     if (live && live.state === "cancelled") {
+      $$(".jf-pill").forEach(function (e) { if (/booked/i.test(e.textContent)) e.style.visibility = "hidden"; });
       R.classList.add("no-cal"); cds.forEach(hide);
       $$("[data-when]").forEach(function (e) { e.textContent = "No call scheduled right now"; });
       show(banner, "This call was cancelled. If you'd like a new time, just reply to your confirmation email."); banner.classList.add("on");
