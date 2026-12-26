@@ -1,4 +1,4 @@
-<script>(function(){function m(n,c){var e=document.createElement("meta");e.name=n;e.content=c;document.head.appendChild(e)}m("robots","noindex,nofollow");m("referrer","no-referrer")})()</script>
+<script>(function(){function m(n,c){var e=document.createElement("meta");e.name=n;e.content=c;document.head.appendChild(e)}document.title="Before our call — JMT Music";m("robots","noindex,nofollow");m("referrer","no-referrer")})()</script>
 <style>div:has(#jmtf-c){max-width:none!important;width:100%!important;margin:0!important;padding:0!important;border:0!important}body{margin:0;background:#f4f1ea}</style><style>html{scroll-behavior:smooth}body{margin:0;background:#f4f1ea}</style><!-- JMT booking block: everything inside #jmtf-c is self-contained for a GoHighLevel Custom JS/HTML element --><div id="jmtf-c" data-target="#ghl-book-calendar"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet"><style>
 #jmtf-c,#jmtf-c *{box-sizing:border-box}
 #jmtf-c {font-family:'Hanken Grotesk',system-ui,-apple-system,sans-serif;font-size:18px;line-height:1.6;-webkit-font-smoothing:antialiased;width:100%;overflow:hidden}
@@ -328,8 +328,8 @@
      t            signed code naming the CRM contact; needed for the form and live status
    Never put email addresses, phone numbers or keys in the link. */
 var JMT_PRECALL = {
-  FORM_ENDPOINT: "https://connector-not-set.invalid/questionnaire",
-  STATUS_ENDPOINT: "https://connector-not-set.invalid/status",
+  FORM_ENDPOINT: "https://jmt-precall.jmtmusicproductions.workers.dev/questionnaire",
+  STATUS_ENDPOINT: "https://jmt-precall.jmtmusicproductions.workers.dev/status",
   CALL_MINUTES: 30,
   CALL_GRACE_MINUTES: 15,   // keep "It's time" showing this long after the call should have ended
   TITLE: "Call with Jonathan Tripp — JMT Music",
