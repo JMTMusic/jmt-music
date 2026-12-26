@@ -1,0 +1,174 @@
+<style>html{scroll-behavior:smooth}body{margin:0;background:#f4f1ea}div:has(#jmtf-c){max-width:none!important;width:100%!important;margin:0!important;padding:0!important;border:0!important}@media(max-width:560px){#jmtf-c #ghl-book-calendar{margin:0 -16px}}</style><!-- JMT booking block: everything inside #jmtf-c is self-contained for a GoHighLevel Custom JS/HTML element --><div id="jmtf-c" data-target="#ghl-book-calendar"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet"><style>
+#jmtf-c,#jmtf-c *{box-sizing:border-box}
+#jmtf-c {font-family:'Hanken Grotesk',system-ui,-apple-system,sans-serif;font-size:18px;line-height:1.6;-webkit-font-smoothing:antialiased;width:100%;overflow:hidden}
+#jmtf-c h1,#jmtf-c h2,#jmtf-c h3,#jmtf-c p,#jmtf-c ul,#jmtf-c figure,#jmtf-c blockquote{margin:0;padding:0}
+#jmtf-c img{display:block;max-width:100%;height:auto}
+#jmtf-c a{color:inherit}
+#jmtf-c button{font:inherit;cursor:pointer}
+#jmtf-c .jf-wrap{max-width:1360px;margin:0 auto;padding:0 clamp(20px,4.5vw,64px)}
+#jmtf-c .jf-mono{font-family:'IBM Plex Mono',ui-monospace,monospace;font-size:12px;font-weight:500;letter-spacing:.04em}
+#jmtf-c .jf-btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:56px;padding:0 30px;border:0;border-radius:999px;text-decoration:none;font-weight:600;font-size:17px;transition:transform .2s,background .2s}
+#jmtf-c .jf-btn:hover{transform:translateY(-2px)}
+#jmtf-c .jf-btn svg{width:16px;height:16px}
+#jmtf-c .jf-masonry{columns:3 300px;column-gap:16px}
+#jmtf-c .jf-t{break-inside:avoid;margin:0 0 16px;display:block}
+#jmtf-c .jf-sk{display:block;height:10px;border-radius:6px;margin:10px 0}
+#jmtf-c .jf-sk:last-child{width:62%}
+#jmtf-c .jf-play{flex:none;border:0;border-radius:50%;display:grid;place-items:center}
+#jmtf-c .jf-play svg{width:12px;height:14px}
+#jmtf-c .jf-i-pause,#jmtf-c .is-playing .jf-i-play{display:none}#jmtf-c .is-playing .jf-i-pause{display:block}
+#jmtf-c .jf-wave{display:flex;align-items:center;gap:2px;flex:1;cursor:pointer;min-width:0;overflow:hidden}
+@media(max-width:560px){#jmtf-c .jf-wave{gap:1px}}
+#jmtf-c .jf-wave i{flex:1;border-radius:2px;min-width:1px}
+#jmtf-c .jf-note{display:none}#jmtf-c .jf-empty .jf-note{display:block}
+#jmtf-c .jf-cal{min-height:720px;display:grid;place-items:center;text-align:center;border:2px dashed currentColor;border-radius:24px;padding:40px}
+
+#jmtf-c {background:#f4f1ea;color:#141311}
+#jmtf-c .jf-top{display:flex;justify-content:center;padding:26px 20px 0}
+#jmtf-c .jf-logo{font-size:13px;letter-spacing:.3em;text-transform:uppercase}#jmtf-c .jf-logo b{font-weight:700}#jmtf-c .jf-logo span{color:#6f6a61;margin-left:.3em}
+#jmtf-c .jf-hero{padding:clamp(36px,5vw,64px) 0 clamp(72px,9vw,120px);text-align:center}
+#jmtf-c .jf-ph{width:clamp(150px,16vw,210px);margin:0 auto 32px;position:relative}
+#jmtf-c .jf-ph img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 25%;border-radius:200px 200px 24px 24px}
+#jmtf-c .jf-ph .jf-mono{position:absolute;left:50%;bottom:-14px;transform:translateX(-50%);white-space:nowrap;background:#fbf9f4;padding:7px 12px;border-radius:999px;box-shadow:0 10px 30px -12px #0003;color:#2559B8}
+#jmtf-c .jf-hero h1{font-weight:600;font-size:clamp(56px,9vw,148px);line-height:.92;letter-spacing:-.055em}
+#jmtf-c .jf-hero h1 span{color:#2559B8}
+#jmtf-c .jf-hero p.lead{font-size:clamp(19px,1.8vw,24px);line-height:1.5;color:#3a3732;max-width:640px;margin:26px auto 0}
+#jmtf-c .jf-cta{display:flex;flex-direction:column;align-items:center;gap:14px;margin-top:36px}
+#jmtf-c .jf-cta .jf-btn{background:#2559B8;color:#fff;min-height:64px;padding:0 40px;font-size:19px;box-shadow:0 18px 40px -16px #2559B8}
+#jmtf-c .jf-price{display:inline-flex;align-items:center;gap:8px;color:#6f6a61;font-size:15px}
+#jmtf-c .jf-price::before{content:"";width:6px;height:6px;border-radius:50%;background:#2559B8}
+#jmtf-c .jf-sec{padding:clamp(72px,9vw,128px) 0}
+#jmtf-c .jf-sh{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;margin-bottom:clamp(32px,4vw,56px)}
+#jmtf-c .jf-sh h2{font-weight:600;font-size:clamp(40px,5vw,76px);line-height:1;letter-spacing:-.045em}
+#jmtf-c .jf-sh p{color:#6f6a61;max-width:380px}
+#jmtf-c .jf-pill{display:inline-flex;align-items:center;gap:8px;padding:7px 13px;border-radius:999px;background:#e7edf8;color:#2559B8;margin-bottom:16px}
+#jmtf-c .jf-t{background:#fbf9f4;border:1px solid #e2ddd2;border-radius:26px;padding:24px}
+#jmtf-c .jf-t:nth-child(3n+2){transform:rotate(.6deg)}#jmtf-c .jf-t:nth-child(3n){transform:rotate(-.5deg)}
+#jmtf-c .jf-tag{display:block;color:#2559B8;margin-bottom:16px}
+#jmtf-c .jf-qm{display:block;font-weight:700;font-size:58px;line-height:.6;color:#2559B8;margin-bottom:6px}
+#jmtf-c .jf-qt{display:block;font-weight:600;font-size:19px}
+#jmtf-c .jf-sk{background:#ebe6db}
+#jmtf-c .jf-t-big{background:#2559B8;color:#fff;border-color:#2559B8}#jmtf-c .jf-t-big .jf-tag{color:#dbe4f7}#jmtf-c .jf-t-big .jf-qm{color:#fff;font-size:90px}#jmtf-c .jf-t-big .jf-qt{font-size:27px}#jmtf-c .jf-t-big .jf-sk{background:#4c78cb;height:14px}#jmtf-c .jf-t-big .jf-who .jf-mono{color:#dbe4f7}#jmtf-c .jf-t-big .jf-av{background:#4c78cb}
+#jmtf-c .jf-chat{display:flex;flex-direction:column;gap:8px;padding:16px;border-radius:20px;background:#f4f1ea}
+#jmtf-c .jf-bub{width:78%;padding:6px 14px;border-radius:18px 18px 18px 4px;background:#fff}#jmtf-c .jf-bub .jf-sk{background:#e6e1d6;margin:6px 0}
+#jmtf-c .jf-bub.me{align-self:flex-end;width:50%;border-radius:18px 18px 4px 18px;background:#141311}#jmtf-c .jf-bub.me .jf-sk{background:#3a3732}
+#jmtf-c .jf-cap{display:block;color:#8f897e;margin-top:10px}
+#jmtf-c .jf-who{display:flex;align-items:center;gap:12px;margin-top:18px;font-size:15px;line-height:1.3}
+#jmtf-c .jf-who b{display:block}#jmtf-c .jf-who .jf-mono{color:#8f897e;font-size:11px}
+#jmtf-c .jf-av{width:40px;height:40px;border-radius:50%;background:#e2ddd2;flex:none}
+#jmtf-c .jf-prodsec{background:#141311;color:#f4f1ea;border-radius:clamp(28px,4vw,48px);margin:0 clamp(10px,1.5vw,20px);padding:clamp(48px,7vw,100px) 0}
+#jmtf-c .jf-prodsec .jf-sh p{color:#a8a399}
+#jmtf-c .jf-prods{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+#jmtf-c .jf-prod{background:#22201d;border-radius:28px;padding:16px;transition:box-shadow .2s}
+#jmtf-c .jf-prod.is-cur{box-shadow:0 0 0 2px #2559B8}
+#jmtf-c .jf-art{position:relative;aspect-ratio:1;border-radius:20px;overflow:hidden;background:radial-gradient(circle at 50% 50%,#141311 0 9%,#f4f1ea 9.5% 11%,#2559B8 11.5% 44%,#1e4a9e 44.5% 45%,#2559B8 45.5% 100%)}
+#jmtf-c .jf-prod:nth-child(2) .jf-art{background:radial-gradient(circle at 50% 50%,#141311 0 9%,#f4f1ea 9.5% 11%,#c9b99a 11.5% 44%,#b8a786 44.5% 45%,#d8cbb0 45.5% 100%)}
+#jmtf-c .jf-art-n{position:absolute;left:20px;bottom:14px;font-weight:700;font-size:clamp(48px,5vw,76px);letter-spacing:-.06em;line-height:1;color:#fff}
+#jmtf-c .jf-prod:nth-child(2) .jf-art-n{color:#141311}
+#jmtf-c .jf-art-l{position:absolute;left:20px;top:18px;background:#fbf9f4;color:#2559B8;padding:6px 10px;border-radius:999px}
+#jmtf-c .jf-pb{padding:22px 10px 8px}
+#jmtf-c .jf-status{color:#a8a399}
+#jmtf-c .jf-prod h3{font-weight:600;font-size:clamp(26px,2.6vw,36px);letter-spacing:-.035em;line-height:1.05;margin-top:8px}
+#jmtf-c .jf-by{color:#a8a399;font-size:15px;margin-top:6px}
+#jmtf-c .jf-ctl{display:flex;align-items:center;gap:14px;margin-top:20px}
+#jmtf-c .jf-play{width:54px;height:54px;background:#f4f1ea;color:#141311}#jmtf-c .is-cur .jf-play{background:#2559B8;color:#fff}
+#jmtf-c .jf-wave{height:44px}#jmtf-c .jf-wave i{background:#3a3732}#jmtf-c .jf-wave i.on{background:#6f9af0}
+#jmtf-c .jf-time{color:#a8a399}#jmtf-c .jf-note{color:#8fb0f2;margin-top:12px}
+#jmtf-c .jf-bcard{background:#fbf9f4;border:1px solid #e2ddd2;border-radius:36px;padding:clamp(24px,4vw,56px)}
+#jmtf-c .jf-bhead{text-align:center;max-width:680px;margin:0 auto clamp(28px,3vw,40px)}
+#jmtf-c .jf-bhead h2{font-weight:600;font-size:clamp(40px,5.4vw,84px);line-height:.98;letter-spacing:-.05em}
+#jmtf-c .jf-bhead p{color:#3a3732;margin-top:18px;font-size:19px}
+#jmtf-c .jf-qual{display:flex;align-items:center;gap:14px;justify-content:center;flex-wrap:wrap;text-align:center;margin:0 auto 18px;padding:14px 20px;border-radius:18px;background:#e7edf8;color:#141311;font-size:16px;max-width:720px}
+#jmtf-c .jf-qual b{font-family:'IBM Plex Mono',monospace;font-size:12px;font-weight:500;color:#2559B8}
+#jmtf-c .jf-cal{background:#f4f1ea;border-color:#c9c2b3;color:#3a3732}
+#jmtf-c .jf-foot{padding:24px clamp(20px,4.5vw,64px);display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;font-size:14px;color:#8f897e}
+@media(max-width:860px){#jmtf-c .jf-prods{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:560px){#jmtf-c .jf-cta .jf-btn{width:100%}#jmtf-c .jf-t{transform:none!important}#jmtf-c .jf-cal{min-height:560px}#jmtf-c .jf-bcard{border-radius:26px}}
+
+#jmtf-c .jf-wall{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;align-items:start}
+#jmtf-c .jf-col{display:flex;flex-direction:column;gap:16px;min-width:0}
+#jmtf-c .jf-wall .jf-t{margin:0}
+#jmtf-c .jf-ex-bub{align-self:flex-start}
+@media(max-width:1000px){#jmtf-c .jf-wall{grid-template-columns:repeat(2,minmax(0,1fr))}#jmtf-c .jf-col:nth-child(3){grid-column:1/-1;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:start}#jmtf-c .jf-col:nth-child(3) .jf-ex-bub{width:auto}}
+@media(max-width:640px){#jmtf-c .jf-wall,#jmtf-c .jf-col:nth-child(3){grid-template-columns:minmax(0,1fr)}#jmtf-c .jf-ex-bub{width:92%}}
+
+#jmtf-c .jf-main{padding:clamp(26px,2.6vw,36px)}
+#jmtf-c .jf-main .jf-qm{font-size:80px;margin-bottom:12px}
+#jmtf-c .jf-mq{font-weight:500;font-size:clamp(21px,1.75vw,26px);line-height:1.38;letter-spacing:-.015em}
+#jmtf-c .jf-main .jf-who{margin-top:24px;font-size:17px}
+#jmtf-c .jf-av{display:grid;place-items:center;font-weight:600;font-size:16px;background:#e7edf8!important;color:#2559B8}
+#jmtf-c .jf-main-2{background:#2559B8;color:#fff;border-color:#2559B8}
+#jmtf-c .jf-main-2 .jf-qm{color:#fff}#jmtf-c .jf-main-2 .jf-av{background:#fff!important}
+#jmtf-c .jf-main-3{background:#141311;color:#f4f1ea;border-color:#141311}
+#jmtf-c .jf-main-3 .jf-qm{color:#6f9af0}
+#jmtf-c .jf-ex{padding:20px 22px}
+#jmtf-c .jf-ex blockquote{line-height:1.45}
+#jmtf-c .jf-ex-lg{background:#e7edf8;border-color:#e7edf8}
+#jmtf-c .jf-ex-lg blockquote{font-weight:600;font-size:clamp(21px,1.9vw,27px);line-height:1.22;letter-spacing:-.025em;color:#1d3f85}
+#jmtf-c .jf-ex-sm blockquote{font-size:16px;color:#57534b}
+#jmtf-c .jf-ex-bub{background:#fff;border-color:#e2ddd2;border-radius:24px 24px 24px 6px;width:88%;box-shadow:0 10px 30px -20px #0004}
+#jmtf-c .jf-ex-bub blockquote{font-size:17px}
+#jmtf-c .jf-wall-note{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-top:10px;color:#8f897e}
+#jmtf-c .hv-type{padding:clamp(48px,8vw,120px) 0 clamp(8px,2vw,24px)}#jmtf-c .hv-type h1{font-size:clamp(60px,11vw,184px);line-height:.9}#jmtf-c .hv-type p.lead{margin-top:30px}#jmtf-c .jf-art img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+@media(max-resolution:1.49dppx),(-webkit-max-device-pixel-ratio:1.49){#jmtf-c{-webkit-font-smoothing:auto}}
+@media(min-width:561px){#jmtf-c .jf-t{--bg:#fbf9f4;--bd:#e2ddd2;--sh:none;--rot:0deg}
+#jmtf-c .jf-main-2{--bg:#2559B8;--bd:#2559B8}#jmtf-c .jf-main-3{--bg:#141311;--bd:#141311}#jmtf-c .jf-ex-lg{--bg:#e7edf8;--bd:#e7edf8}#jmtf-c .jf-ex-bub{--bg:#fff;--sh:0 10px 30px -20px #0004}
+#jmtf-c .jf-t:nth-child(3n+2){--rot:.6deg}#jmtf-c .jf-t:nth-child(3n){--rot:-.5deg}
+#jmtf-c .jf-t:nth-child(3n+2),#jmtf-c .jf-t:nth-child(3n){transform:none;position:relative;z-index:0;background:none;border-color:transparent;box-shadow:none}
+#jmtf-c .jf-t:nth-child(3n+2)::before,#jmtf-c .jf-t:nth-child(3n)::before{content:"";position:absolute;z-index:-1;top:-1px;right:-1px;bottom:-1px;left:-1px;box-sizing:border-box;border:1px solid var(--bd);border-radius:inherit;background:var(--bg);box-shadow:var(--sh);transform:rotate(var(--rot))}}
+</style>
+<div class="jf-top"><span class="jf-logo"><b>JMT</b><span>Music</span></span></div>
+<section class="jf-hero"><div class="hv-type"><div class="jf-wrap"><h1>Your personal<br><span>producer.</span></h1><p class="lead">Your sound, without the compromise.</p><div class="jf-cta"><a href="#ghl-book-calendar" class="jf-btn" data-jf-book>Book a Call <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2v11M3 8.5l5 5 5-5" fill="none" stroke="currentColor" stroke-width="2"/></svg></a><p class="jf-price">From $500/month</p></div></div></div></section>
+<section class="jf-sec" style="padding-top:0"><div class="jf-wrap">
+  <div class="jf-sh"><div><span class="jf-pill jf-mono">Client feedback</span><h2>In their own words.</h2></div></div>
+  <div class="jf-wall"><div class="jf-col"><figure class="jf-t jf-main jf-main-1"><span class="jf-qm" aria-hidden="true">“</span><blockquote class="jf-mq">I honestly can’t tell you how grateful I am for all the work you’ve put into this project. It means so much to me, and I’m genuinely so happy with what we’ve created together!</blockquote><figcaption class="jf-who"><span class="jf-av">D</span><b>Dahami</b></figcaption></figure><figure class="jf-t jf-ex jf-ex-lg"><blockquote>“The chorus is so beautiful, and the overall production is amazing.”</blockquote></figure><figure class="jf-t jf-ex jf-ex-bub"><blockquote>“I think the piano arrangement suits my voice perfectly.”</blockquote></figure><figure class="jf-t jf-ex jf-ex-sm"><blockquote>“Thank you for being clear in your communication, I deeply appreciate it”</blockquote></figure></div><div class="jf-col"><figure class="jf-t jf-ex jf-ex-sm"><blockquote>“I feel like it’s slowly coming together exactly how we imagined it.”</blockquote></figure><figure class="jf-t jf-main jf-main-2"><span class="jf-qm" aria-hidden="true">“</span><blockquote class="jf-mq">I am amazed that you love the writing and that from the start you went deep into wanting to know how to work together, what my vision is, what I have so far and everything to make our collaboration happen, I am really grateful for that.</blockquote><figcaption class="jf-who"><span class="jf-av">K</span><b>Kimberlyn</b></figcaption></figure><figure class="jf-t jf-ex jf-ex-lg"><blockquote>“Yes, that's exactly how I envisioned the sonic structure of the first sections of the song.”</blockquote></figure></div><div class="jf-col"><figure class="jf-t jf-ex jf-ex-sm"><blockquote>“I really appreciate your talent, your attention to detail, and also how available and easy you are to work with.”</blockquote></figure><figure class="jf-t jf-ex jf-ex-bub"><blockquote>“I really can’t wait to get to work with you again.”</blockquote></figure><figure class="jf-t jf-ex jf-ex-lg"><blockquote>“Another great session with Jonathan! I highly recommend him!”</blockquote></figure><figure class="jf-t jf-main jf-main-3"><span class="jf-qm" aria-hidden="true">“</span><blockquote class="jf-mq">I most highly recommend Jonathan! I've worked with him numerous times will continue to because he is highly skilled and has a great ear!</blockquote><figcaption class="jf-who"><span class="jf-av">R</span><b>Rob</b></figcaption></figure></div></div><div class="jf-wall-note jf-mono"><span>Quotes with a name are from individual clients. Other excerpts are from client messages and reviews.</span><span>[Draft — pending client permission to publish]</span></div>
+</div></section>
+<section class="jf-prodsec"><div class="jf-wrap">
+  <div class="jf-sh"><div><span class="jf-pill jf-mono" style="background:#22201d;color:#8fb0f2">RECENT PRODUCTIONS</span><h2>Hear what's possible.</h2></div></div>
+  <div class="jf-prods"><article class="jf-prod jf-player" data-src="https://jmt-funnel-test.vercel.app/funnel/what-i-said-master.mp3" data-bars="56">
+<div class="jf-art"><img src="https://jmt-funnel-test.vercel.app/funnel/what-i-said-cover.jpg" alt="What I Said cover artwork"></div>
+<div class="jf-pb"><span class="jf-mono jf-status">Finished vocal production</span><h3>What I Said</h3><p class="jf-by">Produced by JMT Music</p>
+<div class="jf-ctl"><button class="jf-play" type="button" aria-label="Play What I Said"><svg class="jf-i-play" viewBox="0 0 12 14" aria-hidden="true"><path d="M2 1.5v11l9-5.5z" fill="currentColor"/></svg><svg class="jf-i-pause" viewBox="0 0 12 14" aria-hidden="true"><path d="M2 1h3v12H2zM7 1h3v12H7z" fill="currentColor"/></svg></button><div class="jf-wave" aria-hidden="true"></div><span class="jf-mono jf-time">2:22</span></div>
+<p class="jf-note jf-mono">[Audio placeholder — the authorized track plugs in here]</p></div></article><article class="jf-prod jf-player" data-src="https://jmt-funnel-test.vercel.app/funnel/notice-me-master.mp3" data-bars="56">
+<div class="jf-art"><img src="https://jmt-funnel-test.vercel.app/funnel/notice-me-cover.jpg" alt="Notice Me cover artwork"></div>
+<div class="jf-pb"><span class="jf-mono jf-status">Finished vocal production</span><h3>Notice Me</h3><p class="jf-by">Produced by JMT Music</p>
+<div class="jf-ctl"><button class="jf-play" type="button" aria-label="Play Notice Me"><svg class="jf-i-play" viewBox="0 0 12 14" aria-hidden="true"><path d="M2 1.5v11l9-5.5z" fill="currentColor"/></svg><svg class="jf-i-pause" viewBox="0 0 12 14" aria-hidden="true"><path d="M2 1h3v12H2zM7 1h3v12H7z" fill="currentColor"/></svg></button><div class="jf-wave" aria-hidden="true"></div><span class="jf-mono jf-time">2:45</span></div>
+<p class="jf-note jf-mono">[Audio placeholder — the authorized track plugs in here]</p></div></article></div>
+</div></section>
+<section class="jf-sec"><div class="jf-wrap"><div class="jf-bcard">
+  <div class="jf-bhead"><span class="jf-pill jf-mono">Book a Call</span><h2>Let's talk about your music.</h2><p>Book a call to discuss your music, your vision, and how we can work together.</p></div>
+  <p class="jf-qual"><b>Before you book</b><span>From $500/month</span></p><div id="ghl-book-calendar"><iframe id="jmt-cal" title="Choose a time for your call" data-src="https://link.jmtmusic.studio/widget/booking/wfJCihncPCDP7GUm1OWx" style="width:100%;min-height:720px;border:0;overflow:hidden;display:block" scrolling="no"></iframe></div>
+</div></div></section>
+<div class="jf-foot"><span>© 2026 JMT Music · Jonathan Tripp</span><span>Malvern, PA</span></div><script>(function(){var R=document.getElementById("jmtf-c");if(!R)return;
+R.querySelectorAll("[data-jf-book]").forEach(function(b){b.addEventListener("click",function(e){var t=document.querySelector(R.getAttribute("data-target")||"#ghl-book-calendar");if(t){e.preventDefault();t.scrollIntoView({behavior:"smooth",block:"start"})}})});
+var A=new Audio(),cur=null;A.preload="none";
+function seed(s){return function(){s=(s*9301+49297)%233280;return s/233280}}
+var P=[].slice.call(R.querySelectorAll(".jf-player"));
+P.forEach(function(p,k){var w=p.querySelector(".jf-wave"),r=seed(k*71+13),n=+(p.getAttribute("data-bars")||64),h="";
+for(var i=0;i<n;i++){var v=.25+.75*Math.abs(Math.sin(i/5+k))*(.55+.45*r());h+='<i style="height:'+Math.round(v*100)+'%"></i>'}w.innerHTML=h;
+p.querySelector(".jf-play").addEventListener("click",function(){var src=p.getAttribute("data-src");
+if(!src){p.classList.toggle("jf-empty");return}
+if(cur===p){A.paused?A.play():A.pause();return}
+if(cur)cur.classList.remove("is-playing","is-cur");cur=p;A.src=src;A.play();p.classList.add("is-cur")});
+w.addEventListener("click",function(e){if(cur!==p||!A.duration)return;var b=w.getBoundingClientRect();A.currentTime=(e.clientX-b.left)/b.width*A.duration})});
+function fmt(s){s=Math.floor(s||0);return Math.floor(s/60)+":"+("0"+s%60).slice(-2)}
+A.addEventListener("play",function(){cur&&cur.classList.add("is-playing")});A.addEventListener("pause",function(){cur&&cur.classList.remove("is-playing")});
+A.addEventListener("timeupdate",function(){if(!cur)return;var f=A.currentTime/(A.duration||1),b=cur.querySelectorAll(".jf-wave i");
+for(var i=0;i<b.length;i++)b[i].classList.toggle("on",i/b.length<f);var t=cur.querySelector(".jf-time");if(t)t.textContent=fmt(A.currentTime)+" / "+fmt(A.duration)});
+
+/* calendar: keeps the ad details from the page address with the booking */
+var F=document.getElementById("jmt-cal"),Q=new URLSearchParams(location.search),K=new URLSearchParams();
+["utm_source","utm_medium","utm_campaign","utm_content","utm_term","fbclid","gclid"].forEach(function(k){if(Q.get(k))K.set(k,Q.get(k).slice(0,300))});
+F.src=F.getAttribute("data-src")+(String(K)?"?"+K:"");
+var E=document.createElement("script");E.src="https://link.jmtmusic.studio/js/form_embed.js";document.body.appendChild(E);
+/* analytics: events are recorded on the page; Google Analytics loads only once ANALYTICS is switched on */
+var ANALYTICS=false,GA="G-2H9KT9KB43";window.dataLayer=window.dataLayer||[];window.gtag=window.gtag||function(){window.dataLayer.push(arguments)};
+function track(n,p){window.gtag("event",n,p||{})}
+if(ANALYTICS){var S=document.createElement("script");S.async=true;S.src="https://www.googletagmanager.com/gtag/js?id="+GA;document.head.appendChild(S);window.gtag("js",new Date());window.gtag("config",GA)}
+track("funnel_view");
+R.querySelectorAll("[data-jf-book]").forEach(function(b){b.addEventListener("click",function(){track("book_click")})});
+var title=function(){return cur?cur.querySelector("h3").textContent:""},started={},done={};
+A.addEventListener("play",function(){var t=title();if(!started[t]){started[t]=1;track("audio_play",{track:t})}});
+A.addEventListener("ended",function(){var t=title();if(!done[t]){done[t]=1;track("audio_complete",{track:t})}});
+var booked=false;window.addEventListener("message",function(e){if(e.source!==F.contentWindow)return;var d=e.data;if(!booked&&/booking-complete/.test(typeof d==="string"?d:JSON.stringify(d||""))){booked=true;track("booking_complete")}});
+})();</script></div>
