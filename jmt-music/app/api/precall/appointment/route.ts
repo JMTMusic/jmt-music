@@ -33,7 +33,7 @@ export async function POST(req: Request) {
 
     const iso = toIsoWithOffset(appt.startTime, DEFAULT_TZ);
     if (!iso) {
-      await writeFields(contact.id, { [FIELD.link]: "" }); // workflow falls back to the plain confirmation
+      await writeFields(contact.id, { [FIELD.link]: `${baseUrl()}/your-call/` }); // the page still works without personal details
       return reply({ ok: false, error: "time" }, 422);
     }
     const state = bookingState(prev, await readField(contact, FIELD.state), { id, iso });
