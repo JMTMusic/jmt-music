@@ -66,11 +66,11 @@ async function hmac(keyBytes, text) {
   return crypto.subtle.sign("HMAC", k, enc.encode(text));
 }
 const sign = async (payload, secret) => b64(await hmac(await hmac(enc.encode(secret), "jmt-precall-link-v1"), payload)).slice(0, 32);
-export async function createToken(contactId, expiresAt, secret) {
+async function createToken(contactId, expiresAt, secret) {
   const payload = b64(enc.encode(`${contactId}.${Math.floor(expiresAt / 1000)}`));
   return `${payload}.${await sign(payload, secret)}`;
 }
-export async function readToken(token, secret, now = Date.now()) {
+async function readToken(token, secret, now = Date.now()) {
   if (typeof token !== "string" || token.length > 200) return null;
   const [payload, sig, extra] = token.split(".");
   if (!payload || !sig || extra !== undefined) return null;
@@ -96,7 +96,7 @@ function format(t, off) {
   return new Date(t + off * 60000).toISOString().slice(0, 19) + (off < 0 ? "-" : "+") + two(Math.floor(a / 60)) + ":" + two(a % 60);
 }
 /** ISO time with an explicit offset, or null for anything uncertain, so a wrong time is never shown. */
-export function toIso(value) {
+function toIso(value) {
   if (typeof value !== "string") return null;
   const v = value.trim();
   if (OFFSET.test(v)) { const t = Date.parse(v); return Number.isNaN(t) ? null : format(t, offsetMinutes(t)); }
@@ -111,7 +111,7 @@ export function toIso(value) {
 }
 
 /* ---------- links and state ---------- */
-export function safeFirstName(v) {
+function safeFirstName(v) {
   const s = String(v ?? "").trim().replace(/\s+/g, " ");
   if (!s || s.length > 40 || !/^[\p{L}\p{M}][\p{L}\p{M} '’.\-]*$/u.test(s)) return "";
   return s === s.toLowerCase() ? s.replace(/(^|[ \-])(\p{L})/gu, (_, a, b) => a + b.toUpperCase()) : s;
