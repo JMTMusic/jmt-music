@@ -1,0 +1,518 @@
+<script>(function(){function m(n,c){var e=document.createElement("meta");e.name=n;e.content=c;document.head.appendChild(e)}m("robots","noindex,nofollow");m("referrer","no-referrer")})()</script>
+<style>div:has(#jmtf-c){max-width:none!important;width:100%!important;margin:0!important;padding:0!important;border:0!important}body{margin:0;background:#f4f1ea}</style><style>html{scroll-behavior:smooth}body{margin:0;background:#f4f1ea}</style><!-- JMT booking block: everything inside #jmtf-c is self-contained for a GoHighLevel Custom JS/HTML element --><div id="jmtf-c" data-target="#ghl-book-calendar"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet"><style>
+#jmtf-c,#jmtf-c *{box-sizing:border-box}
+#jmtf-c {font-family:'Hanken Grotesk',system-ui,-apple-system,sans-serif;font-size:18px;line-height:1.6;-webkit-font-smoothing:antialiased;width:100%;overflow:hidden}
+#jmtf-c h1,#jmtf-c h2,#jmtf-c h3,#jmtf-c p,#jmtf-c ul,#jmtf-c figure,#jmtf-c blockquote{margin:0;padding:0}
+#jmtf-c img{display:block;max-width:100%;height:auto}
+#jmtf-c a{color:inherit}
+#jmtf-c button{font:inherit;cursor:pointer}
+#jmtf-c .jf-wrap{max-width:1360px;margin:0 auto;padding:0 clamp(20px,4.5vw,64px)}
+#jmtf-c .jf-mono{font-family:'IBM Plex Mono',ui-monospace,monospace;font-size:12px;font-weight:500;letter-spacing:.04em}
+#jmtf-c .jf-btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:56px;padding:0 30px;border:0;border-radius:999px;text-decoration:none;font-weight:600;font-size:17px;transition:transform .2s,background .2s}
+#jmtf-c .jf-btn:hover{transform:translateY(-2px)}
+#jmtf-c .jf-btn svg{width:16px;height:16px}
+#jmtf-c .jf-masonry{columns:3 300px;column-gap:16px}
+#jmtf-c .jf-t{break-inside:avoid;margin:0 0 16px;display:block}
+#jmtf-c .jf-sk{display:block;height:10px;border-radius:6px;margin:10px 0}
+#jmtf-c .jf-sk:last-child{width:62%}
+#jmtf-c .jf-play{flex:none;border:0;border-radius:50%;display:grid;place-items:center}
+#jmtf-c .jf-play svg{width:12px;height:14px}
+#jmtf-c .jf-i-pause,#jmtf-c .is-playing .jf-i-play{display:none}#jmtf-c .is-playing .jf-i-pause{display:block}
+#jmtf-c .jf-wave{display:flex;align-items:center;gap:2px;flex:1;cursor:pointer;min-width:0;overflow:hidden}
+@media(max-width:560px){#jmtf-c .jf-wave{gap:1px}}
+#jmtf-c .jf-wave i{flex:1;border-radius:2px;min-width:1px}
+#jmtf-c .jf-note{display:none}#jmtf-c .jf-empty .jf-note{display:block}
+#jmtf-c .jf-cal{min-height:720px;display:grid;place-items:center;text-align:center;border:2px dashed currentColor;border-radius:24px;padding:40px}
+
+#jmtf-c {background:#f4f1ea;color:#141311}
+#jmtf-c .jf-top{display:flex;justify-content:center;padding:26px 20px 0}
+#jmtf-c .jf-logo{font-size:13px;letter-spacing:.3em;text-transform:uppercase}#jmtf-c .jf-logo b{font-weight:700}#jmtf-c .jf-logo span{color:#6f6a61;margin-left:.3em}
+#jmtf-c .jf-hero{padding:clamp(36px,5vw,64px) 0 clamp(72px,9vw,120px);text-align:center}
+#jmtf-c .jf-ph{width:clamp(150px,16vw,210px);margin:0 auto 32px;position:relative}
+#jmtf-c .jf-ph img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 25%;border-radius:200px 200px 24px 24px}
+#jmtf-c .jf-ph .jf-mono{position:absolute;left:50%;bottom:-14px;transform:translateX(-50%);white-space:nowrap;background:#fbf9f4;padding:7px 12px;border-radius:999px;box-shadow:0 10px 30px -12px #0003;color:#2559B8}
+#jmtf-c .jf-hero h1{font-weight:600;font-size:clamp(56px,9vw,148px);line-height:.92;letter-spacing:-.055em}
+#jmtf-c .jf-hero h1 span{color:#2559B8}
+#jmtf-c .jf-hero p.lead{font-size:clamp(19px,1.8vw,24px);line-height:1.5;color:#3a3732;max-width:640px;margin:26px auto 0}
+#jmtf-c .jf-cta{display:flex;flex-direction:column;align-items:center;gap:14px;margin-top:36px}
+#jmtf-c .jf-cta .jf-btn{background:#2559B8;color:#fff;min-height:64px;padding:0 40px;font-size:19px;box-shadow:0 18px 40px -16px #2559B8}
+#jmtf-c .jf-price{display:inline-flex;align-items:center;gap:8px;color:#6f6a61;font-size:15px}
+#jmtf-c .jf-price::before{content:"";width:6px;height:6px;border-radius:50%;background:#2559B8}
+#jmtf-c .jf-sec{padding:clamp(72px,9vw,128px) 0}
+#jmtf-c .jf-sh{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;margin-bottom:clamp(32px,4vw,56px)}
+#jmtf-c .jf-sh h2{font-weight:600;font-size:clamp(40px,5vw,76px);line-height:1;letter-spacing:-.045em}
+#jmtf-c .jf-sh p{color:#6f6a61;max-width:380px}
+#jmtf-c .jf-pill{display:inline-flex;align-items:center;gap:8px;padding:7px 13px;border-radius:999px;background:#e7edf8;color:#2559B8;margin-bottom:16px}
+#jmtf-c .jf-t{background:#fbf9f4;border:1px solid #e2ddd2;border-radius:26px;padding:24px}
+#jmtf-c .jf-t:nth-child(3n+2){transform:rotate(.6deg)}#jmtf-c .jf-t:nth-child(3n){transform:rotate(-.5deg)}
+#jmtf-c .jf-tag{display:block;color:#2559B8;margin-bottom:16px}
+#jmtf-c .jf-qm{display:block;font-weight:700;font-size:58px;line-height:.6;color:#2559B8;margin-bottom:6px}
+#jmtf-c .jf-qt{display:block;font-weight:600;font-size:19px}
+#jmtf-c .jf-sk{background:#ebe6db}
+#jmtf-c .jf-t-big{background:#2559B8;color:#fff;border-color:#2559B8}#jmtf-c .jf-t-big .jf-tag{color:#dbe4f7}#jmtf-c .jf-t-big .jf-qm{color:#fff;font-size:90px}#jmtf-c .jf-t-big .jf-qt{font-size:27px}#jmtf-c .jf-t-big .jf-sk{background:#4c78cb;height:14px}#jmtf-c .jf-t-big .jf-who .jf-mono{color:#dbe4f7}#jmtf-c .jf-t-big .jf-av{background:#4c78cb}
+#jmtf-c .jf-chat{display:flex;flex-direction:column;gap:8px;padding:16px;border-radius:20px;background:#f4f1ea}
+#jmtf-c .jf-bub{width:78%;padding:6px 14px;border-radius:18px 18px 18px 4px;background:#fff}#jmtf-c .jf-bub .jf-sk{background:#e6e1d6;margin:6px 0}
+#jmtf-c .jf-bub.me{align-self:flex-end;width:50%;border-radius:18px 18px 4px 18px;background:#141311}#jmtf-c .jf-bub.me .jf-sk{background:#3a3732}
+#jmtf-c .jf-cap{display:block;color:#8f897e;margin-top:10px}
+#jmtf-c .jf-who{display:flex;align-items:center;gap:12px;margin-top:18px;font-size:15px;line-height:1.3}
+#jmtf-c .jf-who b{display:block}#jmtf-c .jf-who .jf-mono{color:#8f897e;font-size:11px}
+#jmtf-c .jf-av{width:40px;height:40px;border-radius:50%;background:#e2ddd2;flex:none}
+#jmtf-c .jf-prodsec{background:#141311;color:#f4f1ea;border-radius:clamp(28px,4vw,48px);margin:0 clamp(10px,1.5vw,20px);padding:clamp(48px,7vw,100px) 0}
+#jmtf-c .jf-prodsec .jf-sh p{color:#a8a399}
+#jmtf-c .jf-prods{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+#jmtf-c .jf-prod{background:#22201d;border-radius:28px;padding:16px;transition:box-shadow .2s}
+#jmtf-c .jf-prod.is-cur{box-shadow:0 0 0 2px #2559B8}
+#jmtf-c .jf-art{position:relative;aspect-ratio:1;border-radius:20px;overflow:hidden;background:radial-gradient(circle at 50% 50%,#141311 0 9%,#f4f1ea 9.5% 11%,#2559B8 11.5% 44%,#1e4a9e 44.5% 45%,#2559B8 45.5% 100%)}
+#jmtf-c .jf-prod:nth-child(2) .jf-art{background:radial-gradient(circle at 50% 50%,#141311 0 9%,#f4f1ea 9.5% 11%,#c9b99a 11.5% 44%,#b8a786 44.5% 45%,#d8cbb0 45.5% 100%)}
+#jmtf-c .jf-art-n{position:absolute;left:20px;bottom:14px;font-weight:700;font-size:clamp(48px,5vw,76px);letter-spacing:-.06em;line-height:1;color:#fff}
+#jmtf-c .jf-prod:nth-child(2) .jf-art-n{color:#141311}
+#jmtf-c .jf-art-l{position:absolute;left:20px;top:18px;background:#fbf9f4;color:#2559B8;padding:6px 10px;border-radius:999px}
+#jmtf-c .jf-pb{padding:22px 10px 8px}
+#jmtf-c .jf-status{color:#a8a399}
+#jmtf-c .jf-prod h3{font-weight:600;font-size:clamp(26px,2.6vw,36px);letter-spacing:-.035em;line-height:1.05;margin-top:8px}
+#jmtf-c .jf-by{color:#a8a399;font-size:15px;margin-top:6px}
+#jmtf-c .jf-ctl{display:flex;align-items:center;gap:14px;margin-top:20px}
+#jmtf-c .jf-play{width:54px;height:54px;background:#f4f1ea;color:#141311}#jmtf-c .is-cur .jf-play{background:#2559B8;color:#fff}
+#jmtf-c .jf-wave{height:44px}#jmtf-c .jf-wave i{background:#3a3732}#jmtf-c .jf-wave i.on{background:#6f9af0}
+#jmtf-c .jf-time{color:#a8a399}#jmtf-c .jf-note{color:#8fb0f2;margin-top:12px}
+#jmtf-c .jf-bcard{background:#fbf9f4;border:1px solid #e2ddd2;border-radius:36px;padding:clamp(24px,4vw,56px)}
+#jmtf-c .jf-bhead{text-align:center;max-width:680px;margin:0 auto clamp(28px,3vw,40px)}
+#jmtf-c .jf-bhead h2{font-weight:600;font-size:clamp(40px,5.4vw,84px);line-height:.98;letter-spacing:-.05em}
+#jmtf-c .jf-bhead p{color:#3a3732;margin-top:18px;font-size:19px}
+#jmtf-c .jf-qual{display:flex;align-items:center;gap:14px;justify-content:center;flex-wrap:wrap;text-align:center;margin:0 auto 18px;padding:14px 20px;border-radius:18px;background:#e7edf8;color:#141311;font-size:16px;max-width:720px}
+#jmtf-c .jf-qual b{font-family:'IBM Plex Mono',monospace;font-size:12px;font-weight:500;color:#2559B8}
+#jmtf-c .jf-cal{background:#f4f1ea;border-color:#c9c2b3;color:#3a3732}
+#jmtf-c .jf-foot{padding:24px clamp(20px,4.5vw,64px);display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;font-size:14px;color:#8f897e}
+@media(max-width:860px){#jmtf-c .jf-prods{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:560px){#jmtf-c .jf-cta .jf-btn{width:100%}#jmtf-c .jf-t{transform:none!important}#jmtf-c .jf-cal{min-height:560px}#jmtf-c .jf-bcard{border-radius:26px}}
+
+#jmtf-c .jf-wall{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;align-items:start}
+#jmtf-c .jf-col{display:flex;flex-direction:column;gap:16px;min-width:0}
+#jmtf-c .jf-wall .jf-t{margin:0}
+#jmtf-c .jf-ex-bub{align-self:flex-start}
+@media(max-width:1000px){#jmtf-c .jf-wall{grid-template-columns:repeat(2,minmax(0,1fr))}#jmtf-c .jf-col:nth-child(3){grid-column:1/-1;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:start}#jmtf-c .jf-col:nth-child(3) .jf-ex-bub{width:auto}}
+@media(max-width:640px){#jmtf-c .jf-wall,#jmtf-c .jf-col:nth-child(3){grid-template-columns:minmax(0,1fr)}#jmtf-c .jf-ex-bub{width:92%}}
+
+#jmtf-c .jf-main{padding:clamp(26px,2.6vw,36px)}
+#jmtf-c .jf-main .jf-qm{font-size:80px;margin-bottom:12px}
+#jmtf-c .jf-mq{font-weight:500;font-size:clamp(21px,1.75vw,26px);line-height:1.38;letter-spacing:-.015em}
+#jmtf-c .jf-main .jf-who{margin-top:24px;font-size:17px}
+#jmtf-c .jf-av{display:grid;place-items:center;font-weight:600;font-size:16px;background:#e7edf8!important;color:#2559B8}
+#jmtf-c .jf-main-2{background:#2559B8;color:#fff;border-color:#2559B8}
+#jmtf-c .jf-main-2 .jf-qm{color:#fff}#jmtf-c .jf-main-2 .jf-av{background:#fff!important}
+#jmtf-c .jf-main-3{background:#141311;color:#f4f1ea;border-color:#141311}
+#jmtf-c .jf-main-3 .jf-qm{color:#6f9af0}
+#jmtf-c .jf-ex{padding:20px 22px}
+#jmtf-c .jf-ex blockquote{line-height:1.45}
+#jmtf-c .jf-ex-lg{background:#e7edf8;border-color:#e7edf8}
+#jmtf-c .jf-ex-lg blockquote{font-weight:600;font-size:clamp(21px,1.9vw,27px);line-height:1.22;letter-spacing:-.025em;color:#1d3f85}
+#jmtf-c .jf-ex-sm blockquote{font-size:16px;color:#57534b}
+#jmtf-c .jf-ex-bub{background:#fff;border-color:#e2ddd2;border-radius:24px 24px 24px 6px;width:88%;box-shadow:0 10px 30px -20px #0004}
+#jmtf-c .jf-ex-bub blockquote{font-size:17px}
+#jmtf-c .jf-wall-note{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-top:10px;color:#8f897e}
+#jmtf-c .hv-type{padding:clamp(48px,8vw,120px) 0 clamp(8px,2vw,24px)}#jmtf-c .hv-type h1{font-size:clamp(60px,11vw,184px);line-height:.9}#jmtf-c .hv-type p.lead{margin-top:30px}#jmtf-c .jf-art img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+#jmtf-c .pc-hero{padding:clamp(40px,7vw,104px) 0 clamp(32px,4vw,56px);text-align:center}
+#jmtf-c .pc-hero h1{font-weight:600;font-size:clamp(56px,10vw,168px);line-height:.9;letter-spacing:-.055em;margin-top:26px}
+#jmtf-c .pc-hero h1 span{color:#2559B8}
+#jmtf-c .pc-hero p.lead{font-size:clamp(19px,1.8vw,24px);line-height:1.5;color:#3a3732;max-width:620px;margin:28px auto 0}
+#jmtf-c .pc-toc{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:32px}
+#jmtf-c .pc-toc a{text-decoration:none;padding:9px 15px;border-radius:999px;border:1px solid #e2ddd2;background:#fbf9f4;font-size:15px}
+#jmtf-c .pc-toc a span{color:#6f6a61;font-family:'IBM Plex Mono',monospace;font-size:12px;margin-right:6px}
+#jmtf-c .pc-toc a:hover{border-color:#2559B8;color:#2559B8}
+#jmtf-c .pc-callcard{background:#fbf9f4;border:1px solid #e2ddd2;border-radius:28px;display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:28px;align-items:center;padding:24px clamp(20px,3vw,36px)}
+#jmtf-c .pc-callcard b.when{display:block;font-size:21px;margin:4px 0 2px}
+#jmtf-c .pc-callcard .mono,#jmtf-c .pc-mono{font-family:'IBM Plex Mono',monospace;font-size:12px;color:#6f6a61;letter-spacing:.04em}
+#jmtf-c .pc-cd{display:flex;gap:10px}#jmtf-c .pc-cd[hidden]{display:none}#jmtf-c .pc-cd div{background:#f4f1ea;border-radius:14px;padding:10px 12px;min-width:68px;text-align:center}
+#jmtf-c .pc-cd b{display:block;font-weight:600;font-size:30px;letter-spacing:-.03em;line-height:1.1;font-variant-numeric:tabular-nums}
+#jmtf-c .pc-cd span{font-family:'IBM Plex Mono',monospace;font-size:10px;color:#6f6a61;text-transform:uppercase;letter-spacing:.08em}
+#jmtf-c .pc-nocd{display:none;color:#6f6a61;font-size:15px;max-width:240px;margin:0}
+#jmtf-c.no-time .pc-cd{display:none}#jmtf-c.no-time .pc-nocd{display:block}
+#jmtf-c .pc-cals{display:flex;flex-direction:column;gap:8px}
+#jmtf-c .pc-cal{display:inline-flex;justify-content:center;align-items:center;min-height:44px;padding:0 18px;border-radius:999px;border:1px solid #141311;text-decoration:none;font-size:14px;font-weight:500;white-space:nowrap}
+#jmtf-c .pc-cal:first-child{background:#2559B8;border-color:#2559B8;color:#fff}
+#jmtf-c .pc-vwrap{background:#fbf9f4;border:1px solid #e2ddd2;border-radius:28px;padding:clamp(12px,1.4vw,18px)}
+#jmtf-c .pc-vsl{position:relative;aspect-ratio:16/9;border-radius:20px;overflow:hidden;cursor:pointer;background:#2a2723}
+#jmtf-c .pc-vsl img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 25%;filter:sepia(.25) brightness(.6)}
+#jmtf-c .pc-vsl .pb{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);display:flex;align-items:center;gap:14px;background:#fbf9f4;border-radius:999px;padding:12px 26px 12px 12px;font-weight:600;white-space:nowrap;transition:transform .2s}
+#jmtf-c .pc-vsl:hover .pb{transform:translate(-50%,-50%) scale(1.04)}
+#jmtf-c .pc-vsl .pb i{width:50px;height:50px;border-radius:50%;background:#2559B8;color:#fff;display:grid;place-items:center}#jmtf-c .pc-vsl .pb svg{width:13px;margin-left:2px}
+#jmtf-c .pc-vsl.on .pb::after{content:"[Video placeholder]";font-family:'IBM Plex Mono',monospace;font-size:12px;color:#6f6a61;font-weight:500}
+#jmtf-c .pc-vrow{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:16px 8px 4px;font-size:16px}
+#jmtf-c .pc-who{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(28px,5vw,80px);align-items:center}
+#jmtf-c .pc-who .ph{position:relative}#jmtf-c .pc-who .ph img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 25%;border-radius:260px 260px 28px 28px}
+#jmtf-c .pc-who .note{position:absolute;right:-18px;bottom:36px;max-width:240px;padding:16px 18px;border-radius:18px;background:#fbf9f4;box-shadow:0 18px 50px -18px #0003;font-size:15px;line-height:1.45}
+#jmtf-c .pc-who .lead{font-size:clamp(20px,1.9vw,25px);line-height:1.45;margin-top:26px}
+#jmtf-c .pc-who .sub{color:#57534b;margin-top:18px}
+#jmtf-c .pc-chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px}#jmtf-c .pc-chips span{padding:8px 14px;border-radius:999px;background:#fbf9f4;border:1px solid #e2ddd2;font-size:14px}
+#jmtf-c .pc-rel{background:#141311;color:#f4f1ea;border-radius:clamp(28px,4vw,40px);padding:clamp(36px,6vw,88px)}
+#jmtf-c .pc-rel .q{font-size:clamp(28px,3.4vw,50px);line-height:1.18;letter-spacing:-.03em;font-weight:500;max-width:1000px;margin-top:22px}
+#jmtf-c .pc-rel .q::before{content:"“";color:#6f9af0;display:block;font-size:2.2em;line-height:.6;margin-bottom:10px}
+#jmtf-c .pc-rel .by{margin-top:22px;color:#a8a399}
+#jmtf-c .pc-rg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:clamp(40px,5vw,64px)}
+#jmtf-c .pc-rg div{background:#22201d;border-radius:22px;padding:24px}#jmtf-c .pc-rg p{color:#bdb7ac;font-size:16px;margin-top:6px}
+#jmtf-c .pc-rg .ic{width:40px;height:40px;border-radius:12px;background:#2559B8;display:grid;place-items:center;margin-bottom:18px;font-family:'IBM Plex Mono',monospace;font-size:14px;font-weight:600}
+#jmtf-c .pc-sg{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(28px,5vw,80px)}
+#jmtf-c .pc-sl{list-style:none;margin:0;padding:0}#jmtf-c .pc-sl li{display:flex;gap:18px;padding:20px 0;border-bottom:1px solid #e2ddd2}#jmtf-c .pc-sl li:first-child{padding-top:0}
+#jmtf-c .pc-sl .k{flex:none;width:34px;height:34px;border-radius:50%;background:#e7edf8;color:#2559B8;display:grid;place-items:center;font-family:'IBM Plex Mono',monospace;font-size:12px;margin-top:2px}
+#jmtf-c .pc-sl li p{color:#57534b;font-size:16px;margin-top:4px}
+#jmtf-c .pc-steps{margin-top:clamp(56px,7vw,96px);display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+#jmtf-c .pc-step{background:#fbf9f4;border:1px solid #e2ddd2;border-radius:28px;padding:24px;position:relative}
+#jmtf-c .pc-step .n{width:44px;height:44px;border-radius:50%;border:1px solid #141311;display:grid;place-items:center;font-family:'IBM Plex Mono',monospace;font-size:13px;margin-bottom:36px}
+#jmtf-c .pc-step p{color:#57534b;font-size:16px;margin-top:6px}
+#jmtf-c .pc-step.here{background:#2559B8;border-color:#2559B8;color:#fff}#jmtf-c .pc-step.here .n{border-color:#fff}#jmtf-c .pc-step.here p{color:#dbe4f7}
+#jmtf-c .pc-step .jf-pill{position:absolute;top:24px;right:20px;background:#fff}
+#jmtf-c .pc-agenda{background:#fbf9f4;border:1px solid #e2ddd2;border-radius:28px;padding:clamp(24px,4vw,56px);display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(28px,5vw,72px)}
+#jmtf-c .pc-agenda h2,#jmtf-c .pc-h2{font-weight:600;font-size:clamp(38px,4.8vw,72px);line-height:1;letter-spacing:-.045em}
+#jmtf-c .pc-agenda .mid{color:#6f6a61;margin-top:20px}
+#jmtf-c .pc-ag{display:grid;gap:10px}#jmtf-c .pc-ag>div{display:grid;grid-template-columns:44px minmax(0,1fr);gap:14px;padding:18px;border-radius:18px;background:#f4f1ea}
+#jmtf-c .pc-ag .t{font-family:'IBM Plex Mono',monospace;font-size:12px;color:#2559B8;padding-top:5px}#jmtf-c .pc-ag p{color:#57534b;font-size:16px;margin-top:4px}
+#jmtf-c .pc-walk{margin-top:14px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+#jmtf-c .pc-walk div{padding:22px;border-radius:22px;background:#e7edf8}#jmtf-c .pc-walk h3{color:#2559B8}#jmtf-c .pc-walk p{color:#3a3732;font-size:15px;margin-top:6px}
+#jmtf-c .pc-final{text-align:center;padding-bottom:clamp(90px,11vw,150px)}
+#jmtf-c .pc-final h2{font-weight:600;font-size:clamp(52px,8vw,128px);line-height:.95;letter-spacing:-.055em;margin-top:22px}
+#jmtf-c .pc-final h2 span{color:#2559B8}
+#jmtf-c .pc-final p{max-width:620px;margin:24px auto 0;color:#3a3732;font-size:20px}
+#jmtf-c .pc-final .pc-cd{justify-content:center;margin:36px 0 20px}#jmtf-c .pc-final .pc-cals{flex-direction:row;justify-content:center;flex-wrap:wrap}#jmtf-c .pc-final .pc-nocd{margin:30px auto;max-width:none}
+#jmtf-c .pc-final .bring{font-size:16px;color:#6f6a61;margin-top:34px}
+#jmtf-c h3{font-weight:600;font-size:21px;letter-spacing:-.01em;line-height:1.25;margin:0}
+@media(max-width:960px){#jmtf-c .pc-callcard,#jmtf-c .pc-who,#jmtf-c .pc-sg,#jmtf-c .pc-agenda{grid-template-columns:minmax(0,1fr)}#jmtf-c .pc-cals{flex-direction:row;flex-wrap:wrap}
+#jmtf-c .pc-rg,#jmtf-c .pc-steps,#jmtf-c .pc-walk{grid-template-columns:repeat(2,minmax(0,1fr))}#jmtf-c .pc-who .ph{max-width:460px}#jmtf-c .pc-who .note{right:-6px}}
+@media(max-width:600px){#jmtf-c .pc-rg,#jmtf-c .pc-steps,#jmtf-c .pc-walk{grid-template-columns:minmax(0,1fr)}#jmtf-c .pc-cd div{min-width:0;flex:1}#jmtf-c .pc-vsl{aspect-ratio:4/5}
+#jmtf-c .pc-vsl .pb{font-size:15px;padding:8px 18px 8px 8px}#jmtf-c .pc-vsl .pb i{width:42px;height:42px}#jmtf-c .pc-who .note{position:relative;right:auto;bottom:auto;margin:-40px 16px 0}}
+
+#jmtf-c .v2-sec{padding:clamp(60px,8.5vw,120px) 0}@media(max-width:600px){#jmtf-c .v2-sec{padding:52px 0}#jmtf-c .v2-sec[style*='padding-top:0']{padding-top:0}#jmtf-c .v2-hero{padding:36px 0 24px}#jmtf-c .v2-video,#jmtf-c .v2-form,#jmtf-c .v2-steps{margin-top:28px}#jmtf-c .v2-meet{gap:28px}#jmtf-c .v2-lead{margin-top:16px}}
+#jmtf-c .v2-narrow{max-width:880px;margin:0 auto}
+#jmtf-c .v2-h2{font-weight:600;font-size:clamp(44px,6.4vw,104px);line-height:.95;letter-spacing:-.055em}
+#jmtf-c .v2-h2 span{color:#2559B8}
+#jmtf-c .v2-lead{font-size:clamp(19px,1.8vw,24px);line-height:1.5;color:#3a3732;max-width:640px;margin-top:22px}
+#jmtf-c .v2-center{text-align:center}#jmtf-c .v2-center .v2-lead{margin-left:auto;margin-right:auto}
+#jmtf-c .v2-hero{padding:clamp(48px,8vw,120px) 0 clamp(28px,4vw,48px);text-align:center}
+#jmtf-c .v2-hero h1{font-weight:600;font-size:clamp(64px,12vw,200px);line-height:.88;letter-spacing:-.06em;margin-top:26px}
+#jmtf-c .v2-hero h1 span{color:#2559B8}
+#jmtf-c .v2-hero .v2-lead{margin:26px auto 0}
+#jmtf-c .v2-banner{display:none;max-width:720px;margin:0 auto 18px;padding:14px 18px;border-radius:16px;background:#e7edf8;color:#1d3f85;font-size:16px;text-align:center}
+#jmtf-c .v2-banner.on{display:block}
+#jmtf-c .v2-call{background:#fbf9f4;border:1px solid #e2ddd2;border-radius:28px;padding:clamp(24px,3vw,40px);display:grid;grid-template-columns:minmax(0,1fr) auto;gap:clamp(20px,3vw,40px);align-items:center}
+#jmtf-c .v2-call .when{display:block;font-weight:600;font-size:clamp(22px,2.2vw,30px);letter-spacing:-.02em;line-height:1.2;margin:6px 0 4px}
+#jmtf-c .v2-call .where{color:#6f6a61;font-size:16px}
+#jmtf-c .v2-call .right{display:flex;flex-direction:column;align-items:flex-end;gap:16px}
+#jmtf-c .v2-state{font-size:16px;color:#3a3732;max-width:300px;text-align:right}
+#jmtf-c .v2-addcal{display:flex;gap:8px;flex-wrap:wrap;margin-top:22px}
+#jmtf-c .v2-addcal button,#jmtf-c .v2-addcal a{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 18px;border-radius:999px;border:1px solid #141311;background:none;color:#141311;font:inherit;font-size:14px;font-weight:500;text-decoration:none;cursor:pointer}
+#jmtf-c .v2-addcal a:first-child{background:#2559B8;border-color:#2559B8;color:#fff}
+#jmtf-c .v2-addcal svg{width:15px;height:15px}
+#jmtf-c.no-cal .v2-addcal{display:none}
+#jmtf-c .v2-video{position:relative;aspect-ratio:16/9;border-radius:24px;overflow:hidden;background:#141311;margin-top:clamp(32px,4vw,52px);box-shadow:0 30px 80px -40px #0006}
+#jmtf-c .v2-video video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;background:#141311}
+#jmtf-c .v2-poster{position:absolute;inset:0;border:0;padding:0;cursor:pointer;background:#141311;display:block;width:100%}
+#jmtf-c .v2-poster img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 28%;filter:sepia(.2) brightness(.62)}
+#jmtf-c .v2-poster .pb{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:clamp(76px,8vw,104px);aspect-ratio:1;border-radius:50%;background:#fbf9f4;color:#141311;display:grid;place-items:center;transition:transform .2s}
+#jmtf-c .v2-poster:hover .pb{transform:translate(-50%,-50%) scale(1.06)}
+#jmtf-c .v2-poster .pb svg{width:24%;margin-left:7%}
+#jmtf-c .v2-poster .cap{position:absolute;left:24px;bottom:20px;color:#f4f1ea;font-size:15px;font-weight:500;text-align:left}
+#jmtf-c .v2-poster .cap span{display:block;font-family:'IBM Plex Mono',monospace;font-size:12px;color:#d9d3c7;font-weight:500;margin-top:4px}
+#jmtf-c .v2-video.playing .v2-poster{display:none}
+#jmtf-c .v2-vmsg{display:none;position:absolute;inset:auto 0 0 0;padding:14px 20px;background:#141311e6;color:#f4f1ea;font-size:14px;text-align:center}
+#jmtf-c .v2-video.err .v2-vmsg{display:block}
+#jmtf-c .v2-meet{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(32px,6vw,96px);align-items:center}
+#jmtf-c .v2-meet img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 25%;border-radius:260px 260px 28px 28px}
+#jmtf-c .v2-meet p{font-size:clamp(18px,1.6vw,21px);line-height:1.6;color:#3a3732;margin-top:20px;max-width:560px}
+#jmtf-c .v2-meet .sig{font-weight:500;color:#141311;margin-top:26px}
+#jmtf-c .v2-steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:clamp(40px,5vw,64px)}
+#jmtf-c .v2-step{background:#fbf9f4;border:1px solid #e2ddd2;border-radius:28px;padding:26px;position:relative;display:flex;flex-direction:column}
+#jmtf-c .v2-step .n{font-family:'IBM Plex Mono',monospace;font-size:13px;color:#6f6a61;margin-bottom:44px}
+#jmtf-c .v2-step h3{font-weight:600;font-size:22px;letter-spacing:-.015em;line-height:1.2}
+#jmtf-c .v2-step p{color:#57534b;font-size:16px;line-height:1.55;margin-top:10px}
+#jmtf-c .v2-step.here{background:#fff;border-color:#2559B8;box-shadow:0 0 0 1px #2559B8,0 24px 60px -36px #2559B8}
+#jmtf-c .v2-step.here .n{color:#2559B8}
+#jmtf-c .v2-here{position:absolute;top:22px;right:20px;display:inline-flex;align-items:center;gap:7px;font-family:'IBM Plex Mono',monospace;font-size:11px;color:#2559B8}
+#jmtf-c .v2-here::before{content:"";width:7px;height:7px;border-radius:50%;background:#2559B8;box-shadow:0 0 0 4px #2559B826}
+#jmtf-c .v2-form{background:#fbf9f4;border:1px solid #e2ddd2;border-radius:32px;padding:clamp(24px,4vw,52px);margin-top:clamp(32px,4vw,52px);display:grid;gap:22px}
+#jmtf-c .v2-form label{display:block;font-weight:600;font-size:17px;margin-bottom:10px}
+#jmtf-c .v2-form label small{font-weight:400;color:#6f6a61;font-size:14px;margin-left:6px}
+#jmtf-c .v2-form textarea,#jmtf-c .v2-form input{width:100%;box-sizing:border-box;font:inherit;font-size:17px;color:#141311;background:#fff;border:1px solid #e2ddd2;border-radius:16px;padding:14px 16px;outline:none;transition:border-color .15s,box-shadow .15s}
+#jmtf-c .v2-form textarea{min-height:120px;resize:vertical;line-height:1.5}
+#jmtf-c .v2-form textarea:focus,#jmtf-c .v2-form input:focus{border-color:#2559B8;box-shadow:0 0 0 3px #2559B826}
+#jmtf-c .v2-reassure{display:flex;gap:12px;align-items:flex-start;background:#e7edf8;color:#1d3f85;border-radius:16px;padding:14px 16px;font-size:16px}
+#jmtf-c .v2-reassure::before{content:"♪";font-weight:700}
+#jmtf-c .v2-actions{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+#jmtf-c .v2-send{min-height:56px;padding:0 30px;border:0;border-radius:999px;background:#2559B8;color:#fff;font:inherit;font-weight:600;font-size:17px;cursor:pointer}
+#jmtf-c .v2-send[disabled]{opacity:.55;cursor:default}
+#jmtf-c .v2-fstatus{font-size:15px;color:#6f6a61;margin:0}
+#jmtf-c .v2-fstatus.err{color:#9b2c1f}#jmtf-c .v2-fstatus.ok{color:#1d6b3a}
+#jmtf-c .v2-end{background:#141311;color:#f4f1ea;border-radius:clamp(28px,4vw,44px);padding:clamp(48px,7vw,104px) clamp(24px,5vw,72px);text-align:center}
+#jmtf-c .v2-end .v2-h2 span{color:#6f9af0}
+#jmtf-c .v2-end .v2-lead{color:#d3ccbf;margin:22px auto 0}
+#jmtf-c .v2-end .appt{display:inline-block;margin-top:32px;padding:16px 24px;border-radius:18px;background:#22201d;font-size:18px}
+#jmtf-c .v2-end .appt b{display:block;font-size:22px;margin-bottom:2px}
+#jmtf-c .v2-end .v2-addcal{justify-content:center}
+#jmtf-c .v2-end .v2-addcal button,#jmtf-c .v2-end .v2-addcal a{border-color:#f4f1ea55;color:#f4f1ea}
+#jmtf-c .v2-end .v2-addcal a:first-child{color:#fff;border-color:#2559B8}
+#jmtf-c .v2-end .pc-cd{justify-content:center;margin-top:28px}#jmtf-c .v2-end .pc-cd div{background:#22201d}#jmtf-c .v2-end .pc-cd span{color:#a8a399}
+#jmtf-c .v2-end .sig{margin-top:30px;color:#a8a399}
+@media(max-width:960px){#jmtf-c .v2-call{grid-template-columns:minmax(0,1fr)}#jmtf-c .v2-call .right{align-items:flex-start}#jmtf-c .v2-state{text-align:left}
+#jmtf-c .v2-meet{grid-template-columns:minmax(0,1fr)}#jmtf-c .v2-meet img{max-width:420px}#jmtf-c .v2-steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){#jmtf-c .v2-steps{grid-template-columns:minmax(0,1fr)}#jmtf-c .v2-step .n{margin-bottom:28px}#jmtf-c .v2-video{aspect-ratio:4/5}
+#jmtf-c .v2-send{width:100%}#jmtf-c .pc-cd div{min-width:0;flex:1}#jmtf-c .v2-addcal a,#jmtf-c .v2-addcal button{flex:1;justify-content:center}}
+/* Sharp text: no font thinning on standard-resolution screens */
+@media(max-resolution:1.49dppx),(-webkit-max-device-pixel-ratio:1.49){#jmtf-c{-webkit-font-smoothing:auto}}
+</style>
+<div class="jf-top"><span class="jf-logo"><b>JMT</b><span>Music</span></span></div>
+
+<section class="v2-hero"><div class="jf-wrap">
+  <span class="jf-pill jf-mono">You're booked</span>
+  <h1>Hey <span data-name>there</span>.</h1>
+  <p class="v2-lead">I can't wait to hear your music. Here's everything you need before we talk.</p>
+</div></section>
+<section style="padding:0 0 clamp(24px,3vw,40px)"><div class="jf-wrap v2-narrow">
+  <p class="v2-banner" data-banner></p>
+  <div class="v2-call">
+    <div><span class="jf-mono" style="color:#6f6a61">Our call</span>
+      <b class="when" data-when>Your call time is in your confirmation email</b>
+      <span class="where" data-where>About 30 minutes · just you and me</span>
+      <div class="v2-addcal"><a href="#" data-gcal target="_blank" rel="noopener"><svg viewBox="0 0 16 16" aria-hidden="true"><rect x="2" y="3" width="12" height="11" rx="2" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M2 6.5h12M5.5 1.5v3M10.5 1.5v3" stroke="currentColor" stroke-width="1.5"/></svg>Google Calendar</a><button type="button" data-ics><svg viewBox="0 0 16 16" aria-hidden="true"><rect x="2" y="3" width="12" height="11" rx="2" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M2 6.5h12M5.5 1.5v3M10.5 1.5v3" stroke="currentColor" stroke-width="1.5"/></svg>Apple / Outlook (.ics)</button></div></div>
+    <div class="right"><div class="pc-cd" data-countdown aria-label="Time until your call"><div><b data-d>0</b><span>days</span></div><div><b data-h>00</b><span>hours</span></div><div><b data-m>00</b><span>min</span></div><div><b data-s>00</b><span>sec</span></div></div><p class="v2-state" data-state hidden></p></div>
+  </div>
+</div></section>
+
+<section class="v2-sec" id="before"><div class="jf-wrap">
+  <div class="v2-center"><h2 class="v2-h2">Before we <span>talk.</span></h2>
+  <p class="v2-lead">A short hello from me — who I am, how I work, and what we can create together.</p></div>
+  <div class="v2-video" data-video>
+    <video preload="metadata" playsinline controls data-src="https://jmt-funnel-test.vercel.app/funnel/jonathan-vsl.mp4"></video>
+    <button class="v2-poster" type="button" aria-label="Play the video"><img src="https://files.leadconnectorhq.com/file/6b3042332af8f74da23e0552/jmt-precall-photo.jpg" alt=""><span class="pb"><svg viewBox="0 0 12 14" aria-hidden="true"><path d="M2 1.5v11l9-5.5z" fill="currentColor"/></svg></span>
+      <span class="cap">A hello from Jonathan<span>Watch before our call</span></span></button>
+    <p class="v2-vmsg">The video couldn't load. Please refresh the page and try again.</p>
+  </div>
+</div></section>
+
+<section class="v2-sec" style="padding-top:0"><div class="jf-wrap v2-meet">
+  <img src="https://files.leadconnectorhq.com/file/6b3042332af8f74da23e0552/jmt-precall-photo.jpg" alt="Jonathan Tripp at the piano">
+  <div><h2 class="v2-h2">Meet your <span>producer.</span></h2>
+    <p>I'm Jonathan — a pianist, musician and producer based in Malvern, PA. I taught myself piano before training classically, and that musician's ear shapes everything I make: melody, arrangement, and the small details that make a song feel like yours.</p>
+    <p>I work with artists as a collaborator. I listen first, share ideas along the way, and build on what feels right to you.</p>
+    <p class="sig">— Jonathan Tripp, JMT Music</p></div>
+</div></section>
+
+<section class="v2-sec" style="padding-top:0"><div class="jf-wrap">
+  <h2 class="v2-h2">How it <span>works.</span></h2>
+  <p class="v2-lead">Collaborative from the first idea to the finished record. You stay involved at every step, without having to figure out production on your own.</p>
+  <div class="v2-steps"><div class="v2-step"><span class="n">01</span><h3>Send what you've got</h3><p>Share your idea, demo, lyrics, or whatever you're working on. It doesn't need to be polished.</p></div><div class="v2-step here"><span class=v2-here>You are here</span><span class="n">02</span><h3>Let's talk about it</h3><p>We'll discuss your vision, what you need, and how I can help bring it to life. It's a real conversation about your music and whether working together is a good fit.</p></div><div class="v2-step"><span class="n">03</span><h3>Build it together</h3><p>We'll shape your sound together, exploring ideas, refining the production, and making sure every decision feels true to your vision. I share early sketches along the way, and your feedback guides where we take them.</p></div><div class="v2-step"><span class="n">04</span><h3>Make it yours</h3><p>Once we're happy with the result, you'll receive the finished production or individual elements we agreed on.</p></div></div>
+</div></section>
+
+<section class="v2-sec" style="padding-top:0" id="music"><div class="jf-wrap v2-narrow">
+  <h2 class="v2-h2">Tell me about your <span>music.</span></h2>
+  <p class="v2-lead">Optional — but it lets me listen before we talk, so our time goes further.</p>
+  <form class="v2-form" data-form novalidate>
+    <div><label for="f-about">Tell me a little about yourself and your music.</label><textarea id="f-about" name="about" maxlength="3000"></textarea></div>
+    <div><label for="f-link">Share a link to your music, demo or voice memo. <small>Any link works</small></label><input id="f-link" name="music_link" type="url" inputmode="url" placeholder="https://" maxlength="500"></div>
+    <div><label for="f-insp">Are there any artists or songs that inspire your sound?</label><textarea id="f-insp" name="inspirations" maxlength="1500" style="min-height:90px"></textarea></div>
+    <p class="v2-reassure">Nothing recorded yet? No worries. We can start from the conversation.</p>
+    <div class="v2-actions"><button class="v2-send" type="submit">Send to Jonathan</button><p class="v2-fstatus" data-fstatus role="status" aria-live="polite"></p></div>
+  </form>
+</div></section>
+
+<section class="v2-sec" style="padding-top:0"><div class="jf-wrap"><div class="v2-end">
+  <h2 class="v2-h2">See you <span>soon.</span></h2>
+  <p class="v2-lead">I'm really looking forward to hearing your music and talking about where you want to take it.</p>
+  <div class="appt" data-endappt><b data-when>Your call time is in your confirmation email</b><span data-where>About 30 minutes · just you and me</span></div>
+  <div class="pc-cd" data-countdown aria-label="Time until your call"><div><b data-d>0</b><span>days</span></div><div><b data-h>00</b><span>hours</span></div><div><b data-m>00</b><span>min</span></div><div><b data-s>00</b><span>sec</span></div></div>
+  <div class="v2-addcal"><a href="#" data-gcal target="_blank" rel="noopener"><svg viewBox="0 0 16 16" aria-hidden="true"><rect x="2" y="3" width="12" height="11" rx="2" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M2 6.5h12M5.5 1.5v3M10.5 1.5v3" stroke="currentColor" stroke-width="1.5"/></svg>Google Calendar</a><button type="button" data-ics><svg viewBox="0 0 16 16" aria-hidden="true"><rect x="2" y="3" width="12" height="11" rx="2" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M2 6.5h12M5.5 1.5v3M10.5 1.5v3" stroke="currentColor" stroke-width="1.5"/></svg>Apple / Outlook (.ics)</button></div>
+  <p class="sig">— Jonathan</p>
+</div></div></section>
+<div class="jf-foot"><span>© 2026 JMT Music · Jonathan Tripp</span><span>Malvern, PA</span></div><script>
+/* ---------- JMT pre-call page ----------
+   One reusable page. The booking service (the connector) builds each link:
+     name         first name
+     appointment  call start, ISO 8601 with offset, URL-encoded
+     t            signed code naming the CRM contact; needed for the form and live status
+   Never put email addresses, phone numbers or keys in the link. */
+var JMT_PRECALL = {
+  FORM_ENDPOINT: "https://connector-not-set.invalid/questionnaire",
+  STATUS_ENDPOINT: "https://connector-not-set.invalid/status",
+  CALL_MINUTES: 30,
+  CALL_GRACE_MINUTES: 15,   // keep "It's time" showing this long after the call should have ended
+  TITLE: "Call with Jonathan Tripp — JMT Music",
+  GA_ID: "G-2H9KT9KB43", GA_HOST: "off-while-testing"   // analytics loads on the real domain only
+};
+
+(function () {
+  var R = document.getElementById("jmtf-c"); if (!R) return;
+  var $$ = function (s) { return [].slice.call(R.querySelectorAll(s)); };
+  var DEFAULT_WHEN = "Your call time is in your confirmation email";
+  var WHERE = "Google Meet · about " + JMT_PRECALL.CALL_MINUTES + " minutes";
+  var timer = null;
+  var TOKEN = new URLSearchParams(location.search).get("t") || "";
+  var live = null;                                  // latest details from the CRM, once checked
+
+  /* name: letters (any language), spaces, apostrophes, hyphens, periods; max 40 */
+  function cleanName(v) {
+    v = (v || "").trim().replace(/\s+/g, " ");
+    if (!v || v.length > 40 || !/^[\p{L}\p{M}][\p{L}\p{M} '’.\-]*$/u.test(v)) return "";
+    return v;
+  }
+  /* appointment: strict ISO 8601 with explicit offset. A "+" left un-encoded arrives as a space;
+     that one case is repaired. Anything else that doesn't match is treated as invalid. */
+  function parseAppointment(raw) {
+    if (raw == null || raw.trim() === "") return { state: "missing" };
+    var v = raw.trim().replace(/ (\d{2}:?\d{2})$/, "+$1");
+    var m = v.match(/^(\d{4})-(\d{2})-(\d{2})T(\d{2}):(\d{2})(?::(\d{2})(?:\.\d{1,3})?)?(Z|[+-](\d{2}):?(\d{2}))$/);
+    if (!m) return { state: "invalid" };
+    if (+m[2] < 1 || +m[2] > 12 || +m[3] < 1 || +m[3] > 31 || +m[4] > 23 || +m[5] > 59 || (m[6] && +m[6] > 59)) return { state: "invalid" };
+    if (m[8] && (+m[8] > 14 || +m[9] > 59)) return { state: "invalid" };
+    var iso = v.replace(/([+-]\d{2})(\d{2})$/, "$1:$2");              // +0500 -> +05:00
+    var d = new Date(iso);
+    var cal = new Date(Date.UTC(+m[1], +m[2] - 1, +m[3]));                 // rejects e.g. Feb 30
+    if (isNaN(d) || cal.getUTCMonth() !== +m[2] - 1 || cal.getUTCDate() !== +m[3]) return { state: "invalid" };
+    if (d.getUTCFullYear() < 2024 || d.getUTCFullYear() > 2100) return { state: "invalid" };
+    return { state: "ok", date: d };
+  }
+  function show(el, t) { el.textContent = t; el.hidden = false; }
+  function hide(el) { el.hidden = true; }
+
+  function render() {
+    var q = new URLSearchParams(location.search);
+    if (timer) { clearTimeout(timer); timer = null; }
+    var name = cleanName(q.get("name"));
+    $$("[data-name]").forEach(function (e) { e.textContent = name || "there"; });
+    $$("[data-where]").forEach(function (e) { e.textContent = WHERE; });
+    var banner = R.querySelector("[data-banner]"), state = R.querySelector("[data-state]");
+    hide(banner); banner.classList.remove("on"); hide(state);
+    var cds = $$("[data-countdown]");
+
+    if (live && live.state === "cancelled") {
+      $$(".jf-pill").forEach(function (e) { if (/booked/i.test(e.textContent)) e.style.visibility = "hidden"; });
+      R.classList.add("no-cal"); cds.forEach(hide);
+      $$("[data-when]").forEach(function (e) { e.textContent = "No call scheduled right now"; });
+      show(banner, "This call was cancelled. If you'd like a new time, just reply to your confirmation email."); banner.classList.add("on");
+      return;
+    }
+    var appt = parseAppointment(q.get("appointment"));
+    if (live && live.state === "active") {                      // the CRM's time wins over an older link
+      var now0 = parseAppointment(live.appointment);
+      if (now0.state === "ok") {
+        if (appt.state === "ok" && appt.date.getTime() !== now0.date.getTime()) { show(banner, "Your call has been moved — here are your new details."); banner.classList.add("on"); }
+        appt = now0;
+      }
+    }
+    if (appt.state !== "ok") {                                  // missing or invalid: never invent a time
+      R.classList.add("no-cal"); cds.forEach(hide);
+      $$("[data-when]").forEach(function (e) { e.textContent = DEFAULT_WHEN; });
+      return;
+    }
+    var d = appt.date, end = new Date(d.getTime() + JMT_PRECALL.CALL_MINUTES * 6e4);
+    var label = d.toLocaleString(undefined, { weekday: "long", month: "long", day: "numeric", hour: "numeric", minute: "2-digit", timeZoneName: "short" });
+    $$("[data-when]").forEach(function (e) { e.textContent = label; });
+    R.classList.remove("no-cal"); cds.forEach(function (e) { e.hidden = false; });
+
+    /* calendar links, built from the same timestamp */
+    var z = function (x) { return x.toISOString().replace(/[-:]/g, "").replace(/\.\d{3}/, ""); };
+    var page = location.origin && location.origin !== "null" ? location.origin + location.pathname : location.href.split("?")[0];
+    var meet = live && live.meet || "";
+    var details = (meet ? "Join with Google Meet: " + meet + "\n\n" : "") + "Looking forward to hearing your music.\n\nYour pre-call page: " + page + location.search;
+    var gl = "https://calendar.google.com/calendar/render?action=TEMPLATE&text=" + encodeURIComponent(JMT_PRECALL.TITLE) +
+             "&dates=" + z(d) + "/" + z(end) + "&details=" + encodeURIComponent(details) +
+             (meet ? "&location=" + encodeURIComponent(meet) : "");
+    R._gcal = gl;                                               // kept off the link itself so analytics never sees it
+    R._ics = function () {
+      var esc = function (s) { return s.replace(/([,;\\])/g, "\\$1").replace(/\n/g, "\\n"); };
+      return ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//JMT Music//Pre-call//EN", "CALSCALE:GREGORIAN", "BEGIN:VEVENT",
+        "UID:" + (live && live.event || z(d) + "-call") + "@jmtmusic.studio", "DTSTAMP:" + z(new Date()), "DTSTART:" + z(d), "DTEND:" + z(end),
+        "SUMMARY:" + esc(JMT_PRECALL.TITLE), "DESCRIPTION:" + esc(details)].concat(meet ? ["LOCATION:" + esc(meet)] : []).concat([
+        "BEGIN:VALARM", "TRIGGER:-PT30M", "ACTION:DISPLAY", "DESCRIPTION:Call with Jonathan in 30 minutes", "END:VALARM",
+        "END:VEVENT", "END:VCALENDAR"]).join("\r\n");
+    };
+
+    /* one clock drives both countdowns; it is computed from the fixed timestamp, so a refresh never resets it */
+    var p = function (n) { return ("0" + n).slice(-2); };
+    function tick() {
+      var now = Date.now(), t = Math.floor((d.getTime() - now) / 1e3);
+      if (t <= 0) {
+        cds.forEach(hide);
+        if (now < end.getTime() + JMT_PRECALL.CALL_GRACE_MINUTES * 6e4) {
+          show(state, "It's time for our call — the joining details are in your confirmation message.");
+          timer = setTimeout(tick, 1000 - (Date.now() % 1000));
+        } else {
+          show(state, "Our call time has passed. Need a new time? Just reply to your confirmation message.");
+          R.classList.add("no-cal");
+        }
+        return;
+      }
+      var D = Math.floor(t / 86400), H = p(Math.floor(t % 86400 / 3600)), M = p(Math.floor(t % 3600 / 60)), S = p(t % 60);
+      cds.forEach(function (e) {
+        e.querySelector("[data-d]").textContent = D; e.querySelector("[data-h]").textContent = H;
+        e.querySelector("[data-m]").textContent = M; e.querySelector("[data-s]").textContent = S;
+      });
+      timer = setTimeout(tick, 1000 - (Date.now() % 1000) + 5);   // aligned to the second
+    }
+    tick();
+  }
+
+  /* .ics download (handler bound once; uses the latest render) */
+  $$("[data-ics]").forEach(function (b) { b.addEventListener("click", function () {
+    if (!R._ics || R.classList.contains("no-cal")) return;
+    track("add_to_calendar", { method: "ics" });
+    var a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([R._ics()], { type: "text/calendar;charset=utf-8" }));
+    a.download = "call-with-jonathan.ics"; document.body.appendChild(a); a.click();
+    setTimeout(function () { URL.revokeObjectURL(a.href); a.remove(); }, 500);
+  }); });
+  $$("[data-gcal]").forEach(function (a) { a.addEventListener("click", function (e) {
+    e.preventDefault(); if (!R._gcal || R.classList.contains("no-cal")) return;
+    track("add_to_calendar", { method: "google" }); window.open(R._gcal, "_blank", "noopener");
+  }); });
+
+  /* video: custom poster, then native controls */
+  $$("[data-video]").forEach(function (v) {
+    var vid = v.querySelector("video"), btn = v.querySelector(".v2-poster");
+    btn.addEventListener("click", function () {
+      if (!vid.src) vid.src = vid.getAttribute("data-src");
+      v.classList.add("playing"); var pr = vid.play(); if (pr && pr.catch) pr.catch(function () {});
+    });
+    var marks = [25, 50, 75];
+    vid.addEventListener("play", function () { if (!vid._s) { vid._s = 1; track("video_start", { video_title: "Pre-call introduction" }); } });
+    vid.addEventListener("timeupdate", function () { while (marks.length && vid.duration && vid.currentTime / vid.duration * 100 >= marks[0]) track("video_progress", { video_title: "Pre-call introduction", video_percent: marks.shift() }); });
+    vid.addEventListener("ended", function () { if (!vid._e) { vid._e = 1; track("video_complete", { video_title: "Pre-call introduction" }); } });
+    vid.addEventListener("error", function () { v.classList.remove("playing"); v.classList.add("err"); });
+  });
+
+  /* form: never pretends to send */
+  $$("[data-form]").forEach(function (f) {
+    var st = f.querySelector("[data-fstatus]"), btn = f.querySelector(".v2-send");
+    f.addEventListener("submit", function (e) {
+      e.preventDefault(); st.className = "v2-fstatus";
+      var data = {}; new FormData(f).forEach(function (v, k) { data[k] = String(v).trim(); });
+      if (!data.about && !data.music_link && !data.inspirations) { st.textContent = "Add anything you'd like to share first — or skip this, it's optional."; return; }
+      if (data.music_link && !/^https?:\/\/\S+$/i.test(data.music_link)) { st.className = "v2-fstatus err"; st.textContent = "That link doesn't look complete — it should start with https://"; return; }
+      if (!TOKEN) { st.className = "v2-fstatus err"; st.textContent = "Please open this page from the link in your confirmation email, so I know who it's from."; return; }
+      data.t = TOKEN;
+      btn.disabled = true; st.textContent = "Sending…";
+      fetch(JMT_PRECALL.FORM_ENDPOINT, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(data) })
+        .then(function (r) { if (!r.ok) throw 0; st.className = "v2-fstatus ok"; st.textContent = "Sent — thank you. I'll listen before our call."; f.reset(); track("precall_form_sent"); })
+        .catch(function () { st.className = "v2-fstatus err"; st.textContent = "That didn't send. Please try again, or reply to your confirmation message."; })
+        .then(function () { btn.disabled = false; });
+    });
+  });
+
+  /* analytics: page address without the personal link details; nothing personal is ever sent */
+  function track(name, p) {
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = window.gtag || function () { window.dataLayer.push(arguments); };
+    window.gtag("event", name, p || {});
+  }
+  if (location.hostname === JMT_PRECALL.GA_HOST) {
+    var s = document.createElement("script"); s.async = true; s.src = "https://www.googletagmanager.com/gtag/js?id=" + JMT_PRECALL.GA_ID; document.head.appendChild(s);
+  }
+  window.dataLayer = window.dataLayer || []; window.gtag = window.gtag || function () { window.dataLayer.push(arguments); };
+  window.gtag("js", new Date());
+  window.gtag("config", JMT_PRECALL.GA_ID, { page_location: location.origin + location.pathname, page_referrer: "", page_title: "Pre-call page" });
+  track("precall_view");
+
+  window.JMT_PRECALL_RENDER = render;
+  render();
+
+  if (TOKEN) fetch(JMT_PRECALL.STATUS_ENDPOINT, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ t: TOKEN }) })
+    .then(function (r) { return r.ok ? r.json() : null; })
+    .then(function (d) { if (d && d.ok) { live = d; render(); } })
+    .catch(function () {});                          // the link's own details still show
+})();
+</script></div>
