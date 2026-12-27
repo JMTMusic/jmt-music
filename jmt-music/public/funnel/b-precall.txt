@@ -256,6 +256,11 @@
 #jmtf-c .v2-send{width:100%}#jmtf-c .pc-cd div{min-width:0;flex:1}#jmtf-c .v2-addcal a,#jmtf-c .v2-addcal button{flex:1;justify-content:center}}
 /* Sharp text: no font thinning on standard-resolution screens */
 @media(max-resolution:1.49dppx),(-webkit-max-device-pixel-ratio:1.49){#jmtf-c{-webkit-font-smoothing:auto}}
+</style><style>/* phone fixes: countdown and calendar buttons */
+#jmtf-c{word-break:normal;overflow-wrap:break-word}
+#jmtf-c .pc-cd b,#jmtf-c .pc-cd span{white-space:nowrap;word-break:normal;overflow-wrap:normal}
+@media(max-width:960px){#jmtf-c .v2-call .right{width:100%;align-items:stretch}#jmtf-c .v2-call .pc-cd{width:100%;max-width:440px}}
+@media(max-width:600px){#jmtf-c .pc-cd{gap:8px}#jmtf-c .pc-cd div{padding:10px 4px}#jmtf-c .pc-cd span{letter-spacing:.04em}#jmtf-c .v2-addcal{flex-direction:column;align-items:stretch}#jmtf-c .v2-addcal a,#jmtf-c .v2-addcal button{width:100%;flex:none;justify-content:center;white-space:nowrap}}
 </style>
 <div class="jf-top"><span class="jf-logo"><b>JMT</b><span>Music</span></span></div>
 
