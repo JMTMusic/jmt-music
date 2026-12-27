@@ -261,6 +261,14 @@
 #jmtf-c .pc-cd b,#jmtf-c .pc-cd span{white-space:nowrap;word-break:normal;overflow-wrap:normal}
 @media(max-width:960px){#jmtf-c .v2-call .right{width:100%;align-items:stretch}#jmtf-c .v2-call .pc-cd{width:100%;max-width:440px}}
 @media(max-width:600px){#jmtf-c .pc-cd{gap:8px}#jmtf-c .pc-cd div{padding:10px 4px}#jmtf-c .pc-cd span{letter-spacing:.04em}#jmtf-c .v2-addcal{flex-direction:column;align-items:stretch}#jmtf-c .v2-addcal a,#jmtf-c .v2-addcal button{width:100%;flex:none;justify-content:center;white-space:nowrap}}
+/* live funnel thumbnail, shown whole; video never cropped */
+#jmtf-c .v2-video{aspect-ratio:16/9}
+#jmtf-c .v2-video video{object-fit:contain}
+#jmtf-c .v2-poster img{object-fit:contain;object-position:50% 50%;filter:none}
+#jmtf-c .v2-poster .cap{display:none}
+#jmtf-c .v2-poster .pb{left:5%;top:auto;bottom:6%;transform:none;width:clamp(40px,8vw,84px)}
+#jmtf-c .v2-poster:hover .pb{transform:scale(1.06)}
+@media(max-width:600px){#jmtf-c .v2-video{border-radius:14px}}
 </style>
 <div class="jf-top"><span class="jf-logo"><b>JMT</b><span>Music</span></span></div>
 
@@ -285,7 +293,7 @@
   <p class="v2-lead">A short hello from me — who I am, how I work, and what we can create together.</p></div>
   <div class="v2-video" data-video>
     <video preload="metadata" playsinline controls data-src="https://files.leadconnectorhq.com/file/6b3063200d9ed86d4b530404/jonathan-vsl.mp4"></video>
-    <button class="v2-poster" type="button" aria-label="Play the video"><img src="https://files.leadconnectorhq.com/file/6b3042332af8f74da23e0552/jmt-precall-photo.jpg" alt=""><span class="pb"><svg viewBox="0 0 12 14" aria-hidden="true"><path d="M2 1.5v11l9-5.5z" fill="currentColor"/></svg></span>
+    <button class="v2-poster" type="button" aria-label="Play the video"><img src="https://files.leadconnectorhq.com/file/6afb3b577c3b573a62854878/thumbnail2.png" alt=""><span class="pb"><svg viewBox="0 0 12 14" aria-hidden="true"><path d="M2 1.5v11l9-5.5z" fill="currentColor"/></svg></span>
       <span class="cap">A hello from Jonathan<span>Watch before our call</span></span></button>
     <p class="v2-vmsg">The video couldn't load. Please refresh the page and try again.</p>
   </div>
