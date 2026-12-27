@@ -279,7 +279,7 @@
   <div class="v2-center"><h2 class="v2-h2">Before we <span>talk.</span></h2>
   <p class="v2-lead">A short hello from me — who I am, how I work, and what we can create together.</p></div>
   <div class="v2-video" data-video>
-    <video preload="metadata" playsinline controls data-src="https://jmt-funnel-test.vercel.app/funnel/jonathan-vsl.mp4"></video>
+    <video preload="metadata" playsinline controls data-src="https://files.leadconnectorhq.com/file/6b3063200d9ed86d4b530404/jonathan-vsl.mp4"></video>
     <button class="v2-poster" type="button" aria-label="Play the video"><img src="https://files.leadconnectorhq.com/file/6b3042332af8f74da23e0552/jmt-precall-photo.jpg" alt=""><span class="pb"><svg viewBox="0 0 12 14" aria-hidden="true"><path d="M2 1.5v11l9-5.5z" fill="currentColor"/></svg></span>
       <span class="cap">A hello from Jonathan<span>Watch before our call</span></span></button>
     <p class="v2-vmsg">The video couldn't load. Please refresh the page and try again.</p>
