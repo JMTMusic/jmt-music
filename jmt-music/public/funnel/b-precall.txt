@@ -268,7 +268,7 @@
 #jmtf-c .v2-poster .cap{display:none}
 #jmtf-c .v2-poster .pb{left:5%;top:auto;bottom:6%;transform:none;width:clamp(40px,8vw,84px)}
 #jmtf-c .v2-poster:hover .pb{transform:scale(1.06)}
-@media(max-width:600px){#jmtf-c .v2-video{border-radius:14px}}
+@media(max-width:600px){#jmtf-c .v2-video{border-radius:14px}#jmtf-c .v2-poster .pb{width:34px;height:34px;bottom:4%}}
 </style>
 <div class="jf-top"><span class="jf-logo"><b>JMT</b><span>Music</span></span></div>
 
