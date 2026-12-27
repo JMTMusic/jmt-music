@@ -139,7 +139,7 @@
   <div class="jf-bhead"><span class="jf-pill jf-mono">Book a Call</span><h2>Let's talk about your music.</h2><p>Book a call to discuss your music, your vision, and how we can work together.</p></div>
   <p class="jf-qual"><b>Before you book</b><span>From $500/month</span></p><div id="ghl-book-calendar"><iframe id="jmt-cal" title="Choose a time for your call" data-src="https://link.jmtmusic.studio/widget/booking/wfJCihncPCDP7GUm1OWx" style="width:100%;min-height:720px;border:0;overflow:hidden;display:block" scrolling="no"></iframe></div>
 </div></div></section>
-<div class="jf-foot"><span>© 2026 JMT Music · Jonathan Tripp</span><span>Malvern, PA</span></div><script>(function(){var R=document.getElementById("jmtf-c");if(!R)return;
+<div class="jf-foot"><span>© 2026 JMT Music · Jonathan Tripp</span><span>Malvern, PA · <a href="https://start.jmtmusic.studio/privacy">Privacy</a></span></div><script>(function(){var R=document.getElementById("jmtf-c");if(!R)return;
 R.querySelectorAll("[data-jf-book]").forEach(function(b){b.addEventListener("click",function(e){var t=document.querySelector(R.getAttribute("data-target")||"#ghl-book-calendar");if(t){e.preventDefault();t.scrollIntoView({behavior:"smooth",block:"start"})}})});
 var A=new Audio(),cur=null;A.preload="none";
 function seed(s){return function(){s=(s*9301+49297)%233280;return s/233280}}

@@ -320,7 +320,7 @@
   <div class="v2-addcal"><a href="#" data-gcal target="_blank" rel="noopener"><svg viewBox="0 0 16 16" aria-hidden="true"><rect x="2" y="3" width="12" height="11" rx="2" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M2 6.5h12M5.5 1.5v3M10.5 1.5v3" stroke="currentColor" stroke-width="1.5"/></svg>Google Calendar</a><button type="button" data-ics><svg viewBox="0 0 16 16" aria-hidden="true"><rect x="2" y="3" width="12" height="11" rx="2" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M2 6.5h12M5.5 1.5v3M10.5 1.5v3" stroke="currentColor" stroke-width="1.5"/></svg>Apple / Outlook (.ics)</button></div>
   <p class="sig">— Jonathan</p>
 </div></div></section>
-<div class="jf-foot"><span>© 2026 JMT Music · Jonathan Tripp</span><span>Malvern, PA</span></div><script>
+<div class="jf-foot"><span>© 2026 JMT Music · Jonathan Tripp</span><span>Malvern, PA · <a href="https://start.jmtmusic.studio/privacy">Privacy</a></span></div><script>
 /* ---------- JMT pre-call page ----------
    One reusable page. The booking service (the connector) builds each link:
      name         first name
@@ -333,7 +333,7 @@ var JMT_PRECALL = {
   CALL_MINUTES: 30,
   CALL_GRACE_MINUTES: 15,   // keep "It's time" showing this long after the call should have ended
   TITLE: "Call with Jonathan Tripp — JMT Music",
-  GA_ID: "G-2H9KT9KB43", GA_HOST: "off-while-testing"   // analytics loads on the real domain only
+  GA_ID: "G-2H9KT9KB43", GA_HOST: "start.jmtmusic.studio"   // analytics loads on the real domain only
 };
 
 (function () {
